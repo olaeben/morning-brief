@@ -11,7 +11,42 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sat, 28 Nov 2026 06:07:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:06:50 +0000</lastBuildDate>
+    <item>
+      <title>2026-11-29 — Spain votes and OPEC plus decides, Netanyahu offers Eisenkot the top job, DWP hit by cyber attack, Brentford thrash United</title>
+      <description>Spain holds a snap general election today and OPEC plus meets to set its 2027 output framework, ahead of a week with US payrolls, ISM surveys and Jensen Huang's appearances before Congress. Netanyahu has offered Gadi Eisenkot the first turn as prime minister in a rotating unity government, and a UN-backed tribunal has rejected Argentina's bid to halt oil drilling off the Falklands. The DWP has confirmed a cyber attack that has kept online benefits services offline, and CISA has added Drupal and GeoServer flaws to its exploited list. In sport, Brentford won 4-0 at Old Trafford, New Zealand beat England 26-8, and Arsenal host Manchester City today.
+
+Sources:
+https://www.icis.com/explore/resources/news/2026/11/25/11243387/oil-falls-on-supply-glut-concerns-eyes-on-29-nov-opec-meeting/
+https://admiralmarkets.com/analytics/traders-blog/opec-meeting-november-29-2026-preview
+https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election
+https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html
+https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-eurozone-cpi-us-jobs-report-salesforce-earnings
+https://wisevoter.com/world/us/2026/11/27/us-markets-week-earnings-retail-merger-review
+https://eurasiabusinessnews.com/2026/11/28/crypto-market-today-november-28-2026-bitcoin-near-59500-as-fridays-rebound-fades/
+https://mlq.ai/news/brent-settles-12-lower-at-9544-but-logs-a-weekly-gain-before-opec/
+https://www.bloomberg.com/news/articles/2026-11-23/spain-poll-shows-feijoo-on-track-to-oust-sanchez-as-premier
+https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html
+https://www.timesofisrael.com/in-major-concession-netanyahu-offers-eisenkot-first-turn-as-pm-in-unity-government/
+https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness
+https://news.un.org/en/story/2026/11/1168895
+https://www.cnn.com/2026/11/28/americas/argentina-falklands-uk-oil-drilling-rejected-intl
+https://www.computerweekly.com/news/366655538/Investigation-underway-into-DWP-cyber-security-incident-as-services-taken-offline
+https://www.yahoo.com/news/world/articles/dwp-confirms-cyber-attack-pensions-162549293.html
+https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+https://breachnews.com/ransomware/brit-insurance-inc-ransom-leak-site-claim/
+https://www.skysports.com/football/manchester-united-vs-brentford/report/559561
+https://www.nbcsports.com/soccer/live/manchester-united-vs-brentford-live-updates-score-goals-highlights-stats-2026-november-28
+https://www.skysports.com/rugby-union/news/13616979/nations-championship-england-8-26-new-zealand-all-blacks-bite-back-in-dismantling-of-steve-borthwicks-side-a-week-on-from-record-loss
+https://www.espn.com/rugby/story/_/id/50592622/france-south-africa-rugby-nations-championship-final
+https://www.skysports.com/premier-league-scores-fixtures
+https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-qualifying-results/</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-11-29.mp3" length="3887820" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>8:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-11-28 — Wall Street books its best week in years, hackers breach US Air Force cloud, Forest beat Chelsea</title>
       <description>US stocks capped a powerful rebound week led by AI and chip names, with the FTSE 100 and Europe also higher. Reuters reports the US pushed Iraq and Venezuela to consider leaving OPEC ahead of Sunday's OPEC plus meeting, while EU leaders failed to agree a 45 billion euro Ukraine loan. In cyber, the US Air Force's Cloud One platform has reportedly been breached, SAP confirms a GitHub-related incident and a Drupal installer flaw is under attack. In sport, Nottingham Forest beat Chelsea 3-2 and Ireland beat Australia 38-14.
