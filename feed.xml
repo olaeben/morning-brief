@@ -11,7 +11,35 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Mon, 30 Nov 2026 06:07:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:06:53 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-01 — Alphabet leads a tech rebound as Vistry collapses, Kim Jong Un in Beijing, vCenter zero-day hit by spies</title>
+      <description>Wall Street ends a losing November on a tech-led bounce, while Vistry's surprise cash call sinks UK housebuilders and Ueda stirs talk of a December Bank of Japan hike. Kim Jong Un makes a state visit to Beijing, Israel approves a first pilot of the Gaza stabilisation force, and Duterte pleads not guilty at the ICC. In cyber, a VMware vCenter zero-day exploited since September, an unpatched Cacti flaw under attack and SAP's GitHub incident. In sport, Carolina rout Tampa Bay and the Premier League goes midweek.
+
+Sources:
+https://www.cnbc.com/2026/12/01/us-dollar-euro-forex-data-federal-reserve.html
+https://www.benzinga.com/trading-ideas/movers/26/11/63718102/alphabet-stock-rallies-6-whats-driving-the-gains
+https://live.euronext.com/en/financial-news/uk-housebuilder-vistrys-shares-slump-after-surprise-cash-call-bigger-loss-warning
+https://www.brecorder.com/news/40451283/boj-chief-signals-strong-chance-of-december-rate-hike
+https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html
+https://www.timesofisrael.com/israel-approves-initial-deployment-of-international-force-in-gaza-after-us-pressure/
+https://kyivindependent.com/ukraine-repels-russian-mechanized-assault-in-zaporizhzhia-oblast-military-says
+https://thediplomat.com/2026/12/former-philippine-president-duterte-pleads-not-guilty-as-icc-trial-opens/
+https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/
+https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/
+https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html
+https://www.esecurityplanet.com/threats/news-sap-cyberattack-source-code-security-incident/
+https://icelandreview.com/news/reykjavik-cyberattack-ransomware-likely-target
+https://www.buccaneers.com/news/panthers-vs-bucs-mnf-game-blog-week-12-2026
+https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/
+https://www.skysports.com/premier-league
+https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-01.mp3" length="4110714" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>8:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-11-30 — Spain swings right as Sánchez concedes, Kospi tops 5,000, Zelensky offers a front-line ceasefire, Arsenal and City share four goals</title>
       <description>Spain's People's Party won Sunday's general election and, with Vox, has a majority in Congress, ending eight years of Pedro Sánchez. Asian markets extended Wall Street's best week in over a year, with the Kospi back above 5,000, while OPEC plus pushed its 2027 quota decision to June. Zelensky says Ukraine is ready for a ceasefire on the current front line, and Netanyahu's unity talks with Eisenkot have collapsed. In cyber, the DWP's online benefits portals remain offline; in sport, Arsenal drew 2-2 with Manchester City and Kimi Antonelli won in Qatar.

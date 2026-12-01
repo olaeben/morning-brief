@@ -32,7 +32,9 @@ _ca = os.environ.get("SSL_CERT_FILE") or os.environ.get("REQUESTS_CA_BUNDLE")
 if _ca and os.path.isfile(_ca):
     import ssl
     import edge_tts.communicate as _etc
-    _etc._SSL_CTX = ssl.create_default_context(cafile=_ca)
+    _ctx = ssl.create_default_context(cafile=_ca)
+    _etc._SSL_CTX = _ctx  # older edge-tts
+    _etc.SSL_CTX = _ctx  # edge-tts >= 7.x imports SSL_CTX from .network
 
 ROOT = Path(__file__).resolve().parent.parent
 SAMPLE_RATE = 24000
