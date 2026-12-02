@@ -11,7 +11,43 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Tue, 01 Dec 2026 06:06:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:07:03 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-02 — Warren Buffett dies at 96, Iran's Hormuz attacks send oil soaring, Schumer sees off a challenge</title>
+      <description>Warren Buffett, the investor who built Berkshire Hathaway, has died at 96, while Wall Street opened December with a chip-led rally after reports that President Trump is weighing a government stake in Nvidia. Oil jumped nearly five per cent as Iran renewed attacks on shipping in the Strait of Hormuz, Russia struck Kyiv again and Chuck Schumer was re-elected Senate Democratic leader. In cyber, CISA flags exploited flaws in Rejetto HFS and TYPO3, and a WP Rocket bug is under attack. In sport, Coventry beat Ipswich and Arsenal and Liverpool play tonight.
+
+Sources:
+https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758
+https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96
+https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093
+https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-1-075900786.html
+https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html
+https://www.local10.com/business/2026/12/01/asian-stocks-mostly-rise-after-a-tech-led-rebound-on-wall-street/
+https://www.marketscreener.com/news/ftse-100-closes-at-two-week-high-on-gains-in-commodities-banks-ce7851dfd18aff27
+https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang
+https://en.oninvest.com/article/oil-prices-rise-nearly-5-iran-resumes-attacks-on-ships-in-the-strait-of-hormuz
+https://www.kitco.com/charts/gold
+https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar
+https://www.yahoo.com/news/us/articles/iran-live-updates-centcom-claims-094954861.html
+https://politicalwire.com/2026/12/01/iran-attacks-the-fleet-of-tugboats-keeping-hormuz-open/
+https://www.themoscowtimes.com/2026/12/01/russian-drone-and-missile-strikes-kill-4-in-kyiv-a812419
+https://english.alarabiya.net/News/world/2026/12/01/kyiv-closes-bridges-to-traffic-as-ukraine-prepares-for-russian-strikes
+https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen
+https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html
+https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/
+https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/
+https://www.securityweek.com/
+https://github.com/SecOpsNews/news/issues/77685
+https://www.skysports.com/football/coventry-city-vs-ipswich-town/report/559568
+https://gogunnerfc.com/arsenal-december-2026-fixtures/
+https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-panthers-crush-bucs-38-20
+https://www.nba.com/game/nyk-vs-chi-0022600322</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-02.mp3" length="4683249" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>9:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-01 — Alphabet leads a tech rebound as Vistry collapses, Kim Jong Un in Beijing, vCenter zero-day hit by spies</title>
       <description>Wall Street ends a losing November on a tech-led bounce, while Vistry's surprise cash call sinks UK housebuilders and Ueda stirs talk of a December Bank of Japan hike. Kim Jong Un makes a state visit to Beijing, Israel approves a first pilot of the Gaza stabilisation force, and Duterte pleads not guilty at the ICC. In cyber, a VMware vCenter zero-day exploited since September, an unpatched Cacti flaw under attack and SAP's GitHub incident. In sport, Carolina rout Tampa Bay and the Premier League goes midweek.
