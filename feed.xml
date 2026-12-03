@@ -11,7 +11,36 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Wed, 02 Dec 2026 06:07:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:06:35 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-03 — FTSE hits a record as Nvidia slides, Trump drops the Iran deal, Arsenal held at Brentford</title>
+      <description>The FTSE 100 closes at a record high while Nvidia falls three per cent ahead of Jensen Huang's Senate testimony. Trump says the US no longer needs a deal with Iran as Hormuz tanker attacks continue, and Rubio warns NATO of Ukraine war spillover. CISA flags an exploited Rejetto HFS flaw, WP Rocket is under attack and Turnitin discloses a breach. Arsenal are held at Brentford as City close the gap to four points.
+
+Sources:
+https://www.marketscreener.com/news/ftse-100-achieves-record-close-but-new-york-mixed-ce7851dcde8dff26
+https://www.gurufocus.com/news/9236118/nvidia-nvda-falls-3-as-ai-stocks-weigh-on-market-dow-extends-winning-streak
+https://www.fool.com/investing/2026/12/02/why-nvidia-stock-is-down-today/
+https://al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains
+https://www.earningswhispers.com/calendar/20261203/1
+https://www.nbcnews.com/politics/donald-trump/us-doesnt-need-peace-deal-iran-vance-corruption-trump-rcna609027
+https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal
+https://www.washingtonpost.com/world/2026/12/02/rubio-warns-growing-risk-war-ukraine-spreading-other-countries/
+https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html
+https://www.justsecurity.org/166508/early-edition-december-2-2026/
+https://bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday
+https://securityweek.com/typo3-cms-vulnerability-exploited-in-attacks
+https://dataconomy.com/2026/12/02/hackers-exploit-critical-wp-rocket-flaw-to-target/
+https://bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems
+https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/
+https://www.skysports.com/football/brentford-vs-arsenal/report/559566
+https://www.rte.ie/sport/soccer/2026/1202/1601464-wednesdays-premier-league-updates/
+https://www.espn.co.uk/nba/schedule</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-03.mp3" length="4110891" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>8:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-02 — Warren Buffett dies at 96, Iran's Hormuz attacks send oil soaring, Schumer sees off a challenge</title>
       <description>Warren Buffett, the investor who built Berkshire Hathaway, has died at 96, while Wall Street opened December with a chip-led rally after reports that President Trump is weighing a government stake in Nvidia. Oil jumped nearly five per cent as Iran renewed attacks on shipping in the Strait of Hormuz, Russia struck Kyiv again and Chuck Schumer was re-elected Senate Democratic leader. In cyber, CISA flags exploited flaws in Rejetto HFS and TYPO3, and a WP Rocket bug is under attack. In sport, Coventry beat Ipswich and Arsenal and Liverpool play tonight.
@@ -474,41 +503,6 @@ https://www.atptour.com/en/news/nitto-atp-finals-2026-results</description>
       <guid isPermaLink="false">morning-brief-2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 07:00:00 +0000</pubDate>
       <itunes:duration>8:10</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-18 — Nvidia beats after Wall Street slide, UK inflation hits 3.6%, Iran-US strikes in the Gulf</title>
-      <description>Nvidia's first results since Jensen Huang's exit beat forecasts after the S&amp;P 500 closed at its lowest since July. UK inflation rose to 3.6% in October on record diesel prices. Iran and the US traded strikes around Bahrain and Qeshm ahead of Thursday's Trump-Xi-Putin meeting. Plus Visa's third-party incident, an exploited Puppet flaw, England's win in Madrid and Pochettino's first day at Manchester United.
-
-Sources:
-https://www.fool.com/coverage/stock-market-today/2026/11/17/stock-market-today-nov-17-stocks-slide-on-ai-chip-and-tech-pressures-salesforce-plummets-9/
-https://www.washingtonpost.com/business/2026/11/17/wall-street-stocks-dow-nasdaq/9f975f00-e2cf-11f1-a99e-b3e3805c6b8b_story.html
-https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-17-222310679.html
-https://www.nbcnews.com/business/business-news/live-blog/nvidia-stock-earnings-report-jensen-huang-rcna609804
-https://www.aljazeera.com/news/2026/11/12/why-did-nvidia-ceo-jensen-huang-resign-and-who-is-colette-kress
-https://www.cnbc.com/2026/11/17/stock-market-today-live-updates.html
-https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2026
-https://www.scmp.com/news/world/europe/article/3374912/uk-inflation-hits-12-month-high-36-soaring-fuel-tobacco-costs
-https://invezz.com/sg/news/2026/11/18/oil-price-today-brent-slips-as-api-shows-528-million-barrel-us-crude-build/
-https://www.npr.org/2026/11/17/nx-s1-6044255/us-iran-war-latest-bahrain
-https://www.aljazeera.com/news/2026/11/17/kuwait-reports-drone-attacks-as-iran-us-trade-attacks-on-qeshm-and-bahrain
-https://www.cbsnews.com/news/trump-putin-xi-jinping-meeting-china-us-russia-talks/
-https://www.cnbc.com/2026/11/16/trump-xi-putin-ukraine-nuclear-tariffs-russia-iran-.html
-https://www.stripes.com/theaters/europe/2026-11-16/ukraine-drone-strike-crimea-bridge-23483059.html
-https://cybernews.com/security/visa-jpmorgan-data-breach/
-https://www.hookphish.com/blog/ransomware-group-inception-hits-advanced-micro-devices-inc-amd/
-https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog
-https://app.opencve.io/cve/CVE-2026-115731
-https://www.espn.com/soccer/report/_/gameId/401861175
-https://www.espn.com/soccer/report/_/gameId/401861186
-https://www.skysports.com/football/news/13610882/mauricio-pochettino-appointed-as-manchester-united-head-coach-after-michael-carricks-sacking-at-old-trafford
-https://www.liverpoolfc.com/news/fixture-updates-three-premier-league-changes-liverpool-november
-https://www.gmanetwork.com/news/sports/othersports/1009899/alexander-zverev-remains-perfect-vs-ben-shelton-now-2-0-at-atp-finals/story/
-https://www.nbcsports.com/tennis/news/fils-beats-jodar-for-1st-win-at-atp-finals-zverev-vs-shelton-next-in-rematch-of-us-open-final</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-11-18.mp3" length="4779243" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>9:57</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
