@@ -11,7 +11,40 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 03 Dec 2026 06:06:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:06:21 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-04 — Bitcoin crashes on an NSA encryption warning, Huang grilled by the Senate, Russia hits a Kyiv shopping centre</title>
+      <description>Bitcoin suffered its worst day since February after US security agencies urged a faster move to quantum-proof encryption, while cybersecurity stocks rallied and the FTSE 100 notched another record close. Jensen Huang acknowledged before the Senate that Nvidia chips have been smuggled into China. Russia struck a Kyiv shopping centre as Germany summoned Moscow's ambassador, Iran claims more tankers have hit mines in Hormuz, and Newcastle deepened Manchester United's misery.
+
+Sources:
+https://www.nasdaq.com/articles/stock-market-news-dec-3-2026
+https://swingfolio.com/daily/us/2026-12-03/afternoon
+https://www.hl.co.uk/shares/stock-market-news/market-reports/london-close-ftse-100-ekes-out-new-record-after-quiet-session
+https://businessupturn.com/finance/stock-market/asian-markets/asian-markets-today-december-4-kospi-jumps-1-70-asx-200-gains-0-56-nikkei-slips-0-20/
+https://www.kitco.com/news/article/2026-12-03/gold-and-silver-rally-weak-services-hiring-offsets-resilient-us-growth
+https://edgeconsultancykw.com/commodities-wrap-3-december-2026/
+https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html
+https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony
+https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways
+https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre
+https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/
+https://www.themoscowtimes.com/2026/12/03/germany-summons-russian-ambassador-after-provocative-attack-near-embassy-in-kyiv-a812442
+https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/
+https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-03-december-2026
+https://cryptobriefing.com/bitcoin-two-year-low-nsa-quantum-warning/
+https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now
+https://therecord.media/accenture-foxconn-ransomware-cyber
+https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/
+https://breachnews.com/ransomware/nvidia-inc-ransom-leak-site-claim/
+https://www.aljazeera.com/sports/2026/12/2/newcastle-beat-manchester-united-2-1-as-premier-league-relegation-woe-grows
+https://www.premierleague.com/en/matchweek/2026_13/blog/thursday?tab=reporting
+https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-justin-tuckers-three-fgs-has-chiefs-up-9-7-at-halftime</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-04.mp3" length="3819455" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>7:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-03 — FTSE hits a record as Nvidia slides, Trump drops the Iran deal, Arsenal held at Brentford</title>
       <description>The FTSE 100 closes at a record high while Nvidia falls three per cent ahead of Jensen Huang's Senate testimony. Trump says the US no longer needs a deal with Iran as Hormuz tanker attacks continue, and Rubio warns NATO of Ukraine war spillover. CISA flags an exploited Rejetto HFS flaw, WP Rocket is under attack and Turnitin discloses a breach. Arsenal are held at Brentford as City close the gap to four points.
@@ -472,37 +505,6 @@ https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League</description>
       <guid isPermaLink="false">morning-brief-2026-11-20</guid>
       <pubDate>Fri, 20 Nov 2026 07:00:00 +0000</pubDate>
       <itunes:duration>8:45</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-19 — Anthropic's record IPO debut, Trump-Xi-Putin talks in China, Iran widens Gulf attacks</title>
-      <description>Anthropic prices the biggest IPO on record at 83 dollars a share ahead of its Nasdaq debut, as hawkish Fed minutes push the dollar to a 19-month high and gold to a 14-month low. Trump, Xi and Putin prepare for three-way talks at APEC in Shenzhen while Iran strikes at Kuwait and Bahrain after a US strike on Qeshm Island. Plus Maersk confirms a breach, an exploited Puppet Enterprise flaw, and Pochettino's first day at Manchester United.
-
-Sources:
-https://www.cnbc.com/2026/11/18/stock-market-today-live-updates.html
-https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-125812319.html
-https://uk.finance.yahoo.com/news/ftse-100-sinks-miners-plummet-174419125.html
-https://www.cnbc.com/2026/11/18/treasury-yields-bonds-fed.html
-https://www.kitco.com/news/article/2026-11-18/gold-plunges-below-3750-silver-tumbles-hawkish-fed-minutes-pressure-metals
-https://businessupturn.com/asia/east-asia/east-asia-markets-close-lower-as-tech-sells-off-across-the-region/
-https://www.news4jax.com/news/2026/11/19/anthropic-set-to-begin-trading-after-pricing-its-stock-at-83-per-share-in-biggest-ipo-on-record/
-https://www.cnn.com/2026/11/17/politics/us-iran-self-defense-strikes
-https://www.cbsnews.com/live-updates/iran-war-us-gulf-retaliation-strikes-strait-of-hormuz/
-https://www.aljazeera.com/news/liveblog/2026/11/19/apec-live-trump-xi-and-putin-to-meet-in-historic-three-way-china-summit
-https://www.cnbc.com/2026/11/18/trump-xi-putin-china-apec.html
-https://aa.com.tr/en/world/morning-briefing-nov-18-2026/4128568
-https://www.securityweek.com/maersk-confirms-data-theft-amid-5-million-extortion-attempt/
-https://www.bleepingcomputer.com/news/security/maersk-confirms-data-breach-as-whitearmor-ransomware-demands-5-million/
-https://cybersecuritynews.com/nvidia-data-breach-claim/
-https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog
-https://therecord.media/
-https://www.skysports.com/football/news/13610882/mauricio-pochettino-appointed-as-manchester-united-head-coach-after-michael-carricks-sacking-at-old-trafford
-https://www.foxsports.com/articles/soccer/chelsea-beats-psg-on-late-goal-and-moves-atop-womens-champions-league-real-madrid-city-also-win
-https://www.atptour.com/en/news/nitto-atp-finals-2026-results</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-11-19.mp3" length="3923687" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-11-19</guid>
-      <pubDate>Thu, 19 Nov 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>8:10</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
