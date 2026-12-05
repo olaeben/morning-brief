@@ -11,7 +11,50 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Fri, 04 Dec 2026 06:06:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:06:29 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-05 — FTSE flirts with 11,000 as US jobs fall and an OpenAI report hits Nvidia, Iran digs in on Hormuz</title>
+      <description>The FTSE 100 broke above 11,000 for the first time intraday and closed at a record, while Wall Street slid after US payrolls unexpectedly fell by 6,000 and a report that OpenAI missed its revenue targets sent Nvidia down sharply. Iran says its conditions for reopening the Strait of Hormuz are non-negotiable, Israel's coalition deadline arrives on Sunday, and DoorDash says hackers used AI tools to steal customer data. Plus a big football weekend and F1 qualifying in Abu Dhabi.
+
+Sources:
+https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html
+https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html
+https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html
+https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-8-report-openai-162438770.html
+https://world-today-journal.com/nvidia-slumps-7-drags-nasdaq-down-2-37-as-weak-payrolls-openai-miss-fuel-tech-rout/
+https://global.morningstar.com/en-gb/news/alliance-news/1796403607325541000/london-market-close-ftse-100-tops-11000-as-us-tech-worries-resurface
+https://www.newshub.co.uk/economy/2026/12/04/ftse-100-breaks-11000-points-for-the-first-time/
+https://www.koreajoongangdaily.com/business/kospi-tumbles-5-to-end-6day-winning-streak/13007200
+https://en.sedaily.com/market/2026/12/04/roller-coaster-kospi-jumps-3-percent-then-plunges-5-percent
+https://mlq.ai/news/european-stocks-end-flat-as-banks-slide-and-chipmakers-rally/
+https://finance.yahoo.com/economy/policy/article/sour-november-jobs-report-isnt-likely-to-stop-the-fed-from-hiking-rates-next-week-135742284.html
+https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075
+https://tradingeconomics.com/commodity/brent-crude-oil
+https://political.org/2026/12/04/iran-says-hormuz-reopening-terms-are-non-negotiable-as-trump-says-new-israeli-strikes-would-make-sense/
+https://www.newsnationnow.com/politics/trump-israel-strikes-iran-make-sense/
+https://www.timesofisrael.com/netanyahu-eisenkot-unity-talks-said-to-collapse-no-further-meetings-planned/
+https://www.cbsnews.com/news/gadi-eizenkot-israel-coalition-government-netanyahu/
+https://en.mercopress.com/2026/12/03/edmundo-gonzalez-returns-to-venezuela-after-27-months-in-exile-with-arrest-warrant-still-in-place
+https://www.upi.com/Top_News/World-News/2026/12/03/latam-venezuela-gonzalez-return-exile/5301796323107/
+https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/
+https://www.washingtonpost.com/business/2026/12/04/doordash-says-hackers-deployed-automated-ai-tools-breach-user-data/
+https://www.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk
+https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog
+https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog
+https://www.cve.org/CVERecord?id=CVE-2026-80325
+https://www.mancity.com/news/mens/brentford-v-city-match-preview-pl-5-dec-63931812
+https://www.safc.com/news/2026/december/04/sunderland-and-newcastle-set-for-historic-250th-derby-meeting
+https://www.vavel.com/en/data/premier-league/fixtures/
+https://www.espn.co.uk/football/schedule/_/league/eng.1
+https://www.the-race.com/formula-1/what-happened-in-2026-f1-abu-dhabi-gp-first-practice/
+https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions
+https://www.nba.com/game/phi-vs-atl-0022601202/box-score</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-05.mp3" length="3919858" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>8:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-04 — Bitcoin crashes on an NSA encryption warning, Huang grilled by the Senate, Russia hits a Kyiv shopping centre</title>
       <description>Bitcoin suffered its worst day since February after US security agencies urged a faster move to quantum-proof encryption, while cybersecurity stocks rallied and the FTSE 100 notched another record close. Jensen Huang acknowledged before the Senate that Nvidia chips have been smuggled into China. Russia struck a Kyiv shopping centre as Germany summoned Moscow's ambassador, Iran claims more tankers have hit mines in Hormuz, and Newcastle deepened Manchester United's misery.
@@ -472,39 +515,6 @@ https://www.rugbypass.com/autumn-nations-series/fixtures-results/</description>
       <guid isPermaLink="false">morning-brief-2026-11-21</guid>
       <pubDate>Sat, 21 Nov 2026 07:00:00 +0000</pubDate>
       <itunes:duration>9:15</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-20 — Anthropic soars 17% in debut as AI sell-off sinks markets, Trump-Xi-Putin summit yields no breakthrough</title>
-      <description>Anthropic closes its record-breaking first day of trading up 17 per cent, but the Dow sheds 1,100 points and Asia slumps as AI spending doubts deepen. Trump, Xi and Putin issue a 'peace declaration' in Shenzhen with no mention of Ukraine, while US-Iran clashes continue around Hormuz. Plus Nvidia probes a ransomware claim, CISA flags four exploited flaws, and Shelton books an ATP Finals semi against Alcaraz.
-
-Sources:
-https://www.cbsnews.com/news/anthropic-ipo-nasdaq-debut-claude-ai/
-https://www.thenationalnews.com/business/markets/2026/11/20/anthropic-share-price-today-ant-listing/
-https://www.washingtonpost.com/business/2026/11/19/wall-street-stocks-dow-nasdaq/6aaf39d0-e463-11f1-a99e-b3e3805c6b8b_story.html
-https://www.stocktitan.net/articles/stock-market-today-live-november-19-2026
-https://www.kotakneo.com/news/global-markets/kospi-nikkei-fall-hang-seng-nears-bear-market-as-ai-selloff-spreads/
-https://www.asiaone.com/money/asian-shares-head-worst-week-2020-ai-rout-deepens
-https://www.lse.co.uk/news/london-market-close-ftse-100-down-but-anthropic-makes-strong-debut-cvq2se0vjggko2j.html
-https://irishtimes.com/business/2026/11/19/ftse-hits-six-week-low-as-risk-aversion-weighs-on-global-shares
-https://www.ons.gov.uk/releases/retailsalesgreatbritainoctober2026
-https://www.cbsnews.com/news/trump-xi-putin-china-apec-summit/
-https://www.scmp.com/news/china/diplomacy/article/3375130/xi-trump-and-putin-peace-declaration-suggests-summit-more-photo-op
-https://www.cbsnews.com/news/putin-russia-ukraine-bridge-strike/
-https://www.cbsnews.com/live-updates/iran-war-us-nuclear-oil-strait-of-hormuz/
-https://www.pbs.org/newshour/world/u-s-strikes-iranian-targets-in-strait-of-hormuz-u-s-official-tells-ap
-https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/
-https://www.securityweek.com/nvidia-responds-to-gentlemen-ransomware-claim/
-https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog
-https://securityaffairs.com/203504/hacking/u-s-cisa-adds-apache-axis-vanderbilt-redcapberriai-litellm-and-synology-dsm-flaws-to-its-known-exploited-vulnerabilities-catalog.html
-https://www.espn.com/soccer/match/_/gameId/401916976/ol-lyonnes-arsenal
-https://www.espn.com/tennis/story/_/id/50534384/shelton-beats-jodar-joins-zverev-alcaraz-atp-finals-semis
-https://www.espn.com/nfl/recap?gameId=401873066
-https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-11-20.mp3" length="4202105" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-11-20</guid>
-      <pubDate>Fri, 20 Nov 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>8:45</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
