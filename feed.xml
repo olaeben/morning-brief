@@ -11,7 +11,41 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Mon, 07 Dec 2026 06:06:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:05:34 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-08 — Nvidia and Tesla drag Wall Street lower before the Fed, Eisenkot heads for a vote, Exchange zero-day exploited</title>
+      <description>US stocks fall as Nvidia's filing delay deepens its slide and Tesla's merger talks with SpaceX collapse, with a Fed rate hike widely expected on Wednesday; the FTSE edges to another record close. Gadi Eisenkot heads for a Knesset confidence vote that could end Benjamin Netanyahu's rule, Iran claims more tanker mine strikes in Hormuz, and Russia hits Ukrainian gas sites. In cyber, an unpatched Exchange Outlook on the web flaw is under attack. In sport, Barcelona host Manchester City tonight and Seattle rout Dallas on Monday Night Football.
+
+Sources:
+https://finwire.io/news/stock-markets-news/nasdaq-closes-15-lower-as-nvidia-and-tesla-lead-selloff-ahead-of-fed-rate-decision
+https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805
+https://www.cityam.com/nvidia-shares-slide-as-huang-scandal-delays-quarterly-financial-filing/
+https://finance.yahoo.com/markets/stocks/articles/nvidia-says-no-issues-older-003741723.html
+https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html
+https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/
+https://www.clickorlando.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/
+https://global.morningstar.com/en-gb/news/alliance-news/1796663195030239200/london-market-close-ftse-100-concedes-gains-amid-fresh-us-tech-woes
+https://www.profilenews.com/en/gold-and-oil-prices-today-december-7-2026/
+https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next
+https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/
+https://www.reviewjournal.com/news/politics-and-government/iran-says-3-oil-tankers-struck-mines-in-the-strait-of-hormuz-3923897/
+https://straits.live/briefs/2026-12-07
+https://www.hngn.com/articles/274065/20261206/kremlin-spurns-western-talks-push-strikes-hit-zaporizhzhia.htm
+https://www.csoonline.com/article/4257645/microsoft-warns-of-actively-exploited-exchange-server-owa-vulnerability.html
+https://www.cyberkendra.com/2026/12/cve-2026-145693-exchange-owa-zero-day.html
+https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/
+https://www.scworld.com/brief/veeam-vulnerabilities-under-active-exploitation
+https://www.freepressjournal.in/business/nestle-faces-80-million-ransom-threat-hackers-claim-theft-of-36-lakh-confidential-files
+https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/
+https://uk.sports.yahoo.com/news/barcelona-vs-man-city-lineups-163653391.html
+https://www.nbcwashington.com/news/sports/nfl/seahawks-cowboys-score-dak-prescott-darnold/4193012/
+https://www.americanfootballinternational.com/nfl-seahawks-demolish-cowboys-36-10-as-dallas-defense-collapses-on-monday-night-football</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-08.mp3" length="4293120" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>8:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-07 — Eisenkot moves to oust Netanyahu, Asia slides on the AI rout, Arsenal held in the derby</title>
       <description>Gadi Eisenkot tells Israel's president he has formed a minority government that would end Benjamin Netanyahu's rule. Asian markets extend Friday's AI-led sell-off as Taiwan drops more than four per cent, with the Fed widely expected to raise rates on Wednesday. In cyber, a critical JetBrains TeamCity flaw draws attacks and Liberty Mutual probes a vendor breach. In sport, Arsenal are held at Tottenham, Sunderland win the Tyne-Wear derby and Max Verstappen wins in Abu Dhabi as Kimi Antonelli is crowned champion.
@@ -480,45 +514,6 @@ https://sports.yahoo.com/articles/monday-night-football-live-updates-210034812.h
       <guid isPermaLink="false">morning-brief-2026-11-24</guid>
       <pubDate>Tue, 24 Nov 2026 07:00:00 +0000</pubDate>
       <itunes:duration>8:52</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-23 — Kospi tumbles as AI sell-off hits Asia, Nato meets over Russian missiles in Poland, Pochettino's nightmare Anfield debut</title>
-      <description>South Korea's market slumped more than four per cent as the AI sell-off and the SEC's Nvidia accounting probe rippled through Asia, even as US futures bounced. Nato meets in Brussels after Poland confirmed three Russian cruise missiles crossed its airspace, while Iran and Bahrain trade claims over strikes. Plus an actively exploited Cisco BroadWorks flaw, Liverpool's four-nil rout of Manchester United and Lauren Price's undisputed title.
-
-Sources:
-https://www.bloomberg.com/news/articles/2026-11-22/asia-braces-for-more-volatility-after-us-selloff-markets-wrap
-https://news.sbs.co.kr/english/article.do?news_id=N1008858894
-https://invezz.com/news/2026/11/23/kospi-crash-today-south-korea-market-rescue-samsung-sk-hynix/
-https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--23-november-2026-23112026
-https://spectrumlocalnews.com/us/snplus/business/2026/11/20/wall-street-nov-20-2026
-https://stockinvest.us/digest/digest-us-market-close-2026-11-20
-https://www.investing.com/news/economy-news/exclusiveus-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-5042460
-https://www.cnbc.com/2026/11/22/stock-market-today-live-updates.html
-https://fortune.com/2026/11/22/stock-market-today-dow-futures-sp500-nasdaq-correction-ai-bust/
-https://uk.investing.com/news/stock-market-news/ftse-100-today-stocks-fall-on-tech-metals-rout-despite-uk-retail-beat-4995167
-https://www.riotimesonline.com/key-market-events-for-the-week-of-november-23-27-2026/
-https://www.stocktitan.net/articles/earnings-calendar-week-of-november-23-2026
-https://www.stripes.com/theaters/europe/2026-11-22/poland-russia-nato-missiles-23541547.html
-https://en.protothema.gr/2026/11/23/all-three-missiles-that-violated-polish-airspace-were-russian-nato-to-meet-today/
-https://www.euronews.com/2026/11/22/14-people-missing-after-russian-drone-strike-on-kyiv-region
-https://tass.com/world/2222947
-https://www.sofx.com/iranian-strike-hits-bahrain-industrial-site-as-irgc-claims-u-s-patriot-radar-hits/
-https://www.iranintl.com/en/202611226299
-https://www.bleepingcomputer.com/news/security/cisa-flags-cisco-broadworks-flaw-as-actively-exploited-in-attacks/
-https://securityweek.com/threat-actors-exploit-openwave-cisco-broadworks-vulnerabilities
-https://www.ransomware.live/id/U2Ftc3VuZyBHcm91cDogMVRCIERhdGEgQnJlYWNoIGZyb20gUmFuc29td2FyZSBBdHRhY2tASFlGTE9DSw
-https://www.businessinsurance.com/jpmorgan-visa-mastercard-say-third-party-vendors-targeted-in-cyberattack/
-https://www.espn.com/soccer/story/_/id/50563684/liverpool-ruin-pochettino-manchester-united-debut
-https://www.nbcsports.com/soccer/live/liverpool-vs-manchester-united-live-updates-score-goals-highlights-stats-2026-november-22
-https://www.skysports.com/boxing/news/13614565/lauren-price-makes-boxing-history-for-wales-with-first-undisputed-championship-win-as-she-shuts-out-michaela-kotaskova
-https://www.cbssports.com/nfl/gametracker/recap/NFL_20261122_PIT@PHI/
-https://www.cbssports.com/nfl/gametracker/boxscore/NFL_20261122_TB@DET/
-https://www.cbssports.com/nfl/gametracker/recap/NFL_20261122_JAC@NYG/</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-11-23.mp3" length="4198858" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>8:45</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
