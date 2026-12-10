@@ -11,7 +11,48 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Wed, 09 Dec 2026 06:06:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:05:48 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-10 — Fed hikes and signals more, Israel votes on Eisenkot, NemesIIS under mass attack, Madrid sink Arsenal</title>
+      <description>The Fed raises rates a quarter point to 4 to 4.25 per cent and signals two more hikes in 2027; Wall Street ends flat, Broadcom beats, Asian chip stocks rally and the FTSE sits at a record close ahead of US inflation data. Israel's Knesset votes today on Gadi Eisenkot's government, Houthis hit Riyadh's Kingdom Tower and Washington tightens the squeeze on Iranian oil. The NemesIIS flaw in Microsoft IIS and ASP.NET is being mass-exploited. Real Madrid beat Arsenal 4-2, Porto win at Anfield and the Celtics reach the NBA Cup final.
+
+Sources:
+https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026
+https://www.swissinfo.ch/eng/stocks-fall-as-fed-hikes-and-signals-more-to-come:-markets-wrap/92509541
+https://www.bloomberg.com/news/articles/2026-12-09/the-fed-s-new-dot-plot-after-its-december-meeting-chart
+https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026
+https://www.news4jax.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/
+https://www.fxstreet.com/news/asian-stock-markets-capitalize-on-broadcoms-upgraded-guidance-ignore-hawkish-fed-policy-202612100404
+https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat
+https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars
+https://www.marketscreener.com/news/ftse-100-fades-from-record-level-but-peers-rise-ce7850dad88df525
+https://www.share-talk.com/ftse-100-hits-new-record-close-as-melrose-surges-22/
+https://primexbt.com/news/brent-settles-0-7-lower-at-90-10-as-u-s-crude-build-outweighs-hormuz-tanker-atta/
+https://www.morningstar.com/economy/falling-gas-prices-seen-driving-november-cpi-down-core-inflation-remains-elevated
+https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html
+https://www.haaretz.com/israel-news/israel-politics/2026-12-09/ty-article/.premium/eisenkot-unveils-coalition-deals-24-hours-before-vote-that-could-oust-netanyahu/000001a2-5ab9-d619-adb3-7fbb83630000
+https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site
+https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/
+https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions
+https://gcaptain.com/bessent-claims-victory-over-iranian-oil-exports-as-treasury-expands-sanctions/
+https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt
+https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
+https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/
+https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework
+https://www.bitdefender.com/en-us/blog/businessinsights/technical-advisory-nemesiis-rce-in-iis-and-aspnet-framework-cve-2026-142748
+https://pasqualepillitteri.it/en/news/41246/cisco-secure-email-gateway-flaw-cve-2026-131530-exploited
+https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/
+https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696
+https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700
+https://citizen.digital/article/beier-late-show-helps-dortmund-sink-inter-in-champions-league-n395388
+https://www.nba.com/news/emirates-nba-cup-live-updates-semifinals-december-8
+https://sports.yahoo.com/nba/live/celtics-hawks-nba-cup-live-updates-score-semifinals-stats-highlights-231713589.html</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-10.mp3" length="4463799" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>9:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-09 — Fed set to hike tonight, Eisenkot counts votes, Exchange zero-day still unpatched, Slavia stun Bayern</title>
       <description>Wall Street rebounds on software and Microsoft as the Fed prepares to raise rates tonight, with the dot plot in focus; Asia slips and the FTSE steps back from its record. Gadi Eisenkot races to win a Knesset confidence vote, Iran claims more tanker mine strikes in Hormuz and Russian strikes continue in Ukraine. Microsoft's huge December Patch Tuesday leaves an exploited Exchange flaw unpatched. Slavia Prague win 5-3 at Bayern, Barcelona beat Manchester City, and Arsenal host Real Madrid tonight.
@@ -488,37 +529,6 @@ https://www.nba.com/news/emirates-nba-cup-2026-live-updates-november-25</descrip
       <guid isPermaLink="false">morning-brief-2026-11-26</guid>
       <pubDate>Thu, 26 Nov 2026 07:00:00 +0000</pubDate>
       <itunes:duration>8:48</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-25 — Chip sell-off returns as Nvidia rally fades and Kospi slides, Russia warns Estonia of open war, Villa beaten in Istanbul</title>
-      <description>Nvidia gives back almost 6 per cent and chip stocks slump as the Dow closes above 50,000, with Asian tech hammered overnight and US inflation data due this afternoon. Russia accuses Estonia of pushing towards open war, Ukraine claims a drone strike on a Russian warship in Libya, and Iran says tankers hit mines in Hormuz. In cyber, a critical ScreenConnect flaw is under active attack. In sport, no English wins in the Champions League, but England level the T20 series in Australia.
-
-Sources:
-https://startupfortune.com/the-dow-closes-at-50019-while-nasdaq-drops-148-on-an-ai-chip-selloff/
-https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-november-25-2026/
-https://www.koreajoongangdaily.com/business/kospi-tumbles-46-triggering-sellside-trading-curb/12989718
-https://www.marketscreener.com/news/miners-peg-back-ftse-100-while-anthropic-slumps-ce7851dbda80fe22
-https://www.cnbc.com/2026/11/24/gold-bargain-buying-us-inflation-data.html
-https://nationthailand.com/news/world/40073886
-https://www.theglobeandmail.com/business/article-trump-tariffs-excess-factory-capacity-november-24/
-https://mlq.ai/news/what-to-watch-wednesday-nov-25-gdp-october-pce-and-durable-goods-at-830-am-deere-and-li-auto-results-before-thanksgiving/
-https://www.aljazeera.com/news/2026/11/23/russia-threatens-hostile-estonia-with-open-war
-https://www.cnbc.com/2026/11/24/russia-estonia-ukraine-war-nato-finland.html
-https://www.cbc.ca/news/world/ukraine-attack-russian-warship-libya-merkury-9.7432215
-https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html
-https://www.huntress.com/blog/cve-2026-84869-screenconnect-technician-exploitation
-https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/
-https://therecord.media/cyberattacks-uk-artificial-intelligence
-https://thenextweb.com/news/microsoft-code-red-exchange-online-outage-memos-reuters
-https://skysports.com/football/news/13615959/galatasaray-1-0-aston-villa-deniz-guls-late-winner-in-champions-league-league-phase-extends-villas-winless-run
-https://sports.yahoo.com/soccer/live/champions-league-jude-bellingham-kylian-mbappe-help-real-madrid-hit-for-5-against-psv-manchester-city-arsenal-settle-for-home-draws-221509772.html
-https://www.skysports.com/cricket/news/13615904/england-thrash-australia-in-second-t20i-as-big-aneurin-donald-and-phil-salt-partnership-sparks-eight-wicket-win
-https://www.nba.com/news/emirates-nba-cup-2026-live-updates-november-24</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-11-25.mp3" length="4557130" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>9:30</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
