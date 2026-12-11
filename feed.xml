@@ -11,7 +11,42 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 10 Dec 2026 06:05:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:06:19 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-11 — Eisenkot ousts Netanyahu, Wall Street sinks 3 per cent, F5 zero-day under attack</title>
+      <description>Gadi Eisenkot is sworn in as Israel's prime minister after a 58 to 50 Knesset vote ends the Netanyahu era. Wall Street suffers a broad selloff a day after the Fed's hike, dragging Asia lower, with UK GDP due this morning. Putin gives no timeline for ending the war in Ukraine, F5 and Microsoft flaws are under active attack, and Bournemouth's perfect Europa League run ends.
+
+Sources:
+https://www.cnbc.com/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu.html
+https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm
+https://portfolio-terminal.com/markets/stock-market-close/december-10-2026
+https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html
+https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-broadcom-jumps-on-strong-fiscal-q4-results-and-ai-revenue-guidance/
+https://finance.yahoo.com/news/nvidia-stocks-move-lower-0-181000400.html
+https://www.bls.gov/news.release/cpi.nr0.htm
+https://www.cbsnews.com/news/cpi-report-inflation-november-2026/
+https://live.euronext.com/en/financial-news/ftse-100-ends-lower-financial-commodity-linked-stocks-drag
+https://www.nationthailand.com/news/world/40074501
+https://www.cnbc.com/2026/12/10/oil-wti-brent-hormuz-dollar.html
+https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html
+https://www.kotakneo.com/news/global-markets/japan-stock-market-today-nikkei-225-index-plunges-nearly-2000-points-as-tech-stocks-track-wall-street-sell-off/
+https://aktiencheck.de/artikel/uk-gdp-october-2026-preview-ons-11-december-en
+https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference
+https://www.cbsnews.com/news/putin-touts-nuclear-arsenal-success-in-ukraine-year-end-press-conference/
+https://saudigazette.com.sa/article/666820/world/us-threatens-iran-with-devastating-response-if-it-attacks-us-forces-or-allies
+https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html
+https://www.csoonline.com/article/4225721/f5-fixes-actively-exploited-zero-day-flaw-in-big-ip-apm.html
+https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/amp/
+https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/
+https://www.uefa.com/uefaeuropaleague/news/02ac-2246bd430f71-2699961b9122-1000--europa-league-matchday-6-round-up-milan-outclass-sunderla/
+https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-vikings-hold-on-for-10-9-win-over-patriots
+https://worldinsport.com/premier-league-weekend-preview-12-14-december-2026/</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-11.mp3" length="4234146" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>8:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-10 — Fed hikes and signals more, Israel votes on Eisenkot, NemesIIS under mass attack, Madrid sink Arsenal</title>
       <description>The Fed raises rates a quarter point to 4 to 4.25 per cent and signals two more hikes in 2027; Wall Street ends flat, Broadcom beats, Asian chip stocks rally and the FTSE sits at a record close ahead of US inflation data. Israel's Knesset votes today on Gadi Eisenkot's government, Houthis hit Riyadh's Kingdom Tower and Washington tightens the squeeze on Iranian oil. The NemesIIS flaw in Microsoft IIS and ASP.NET is being mass-exploited. Real Madrid beat Arsenal 4-2, Porto win at Anfield and the Celtics reach the NBA Cup final.
@@ -496,39 +531,6 @@ https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and
       <guid isPermaLink="false">morning-brief-2026-11-27</guid>
       <pubDate>Fri, 27 Nov 2026 07:00:00 +0000</pubDate>
       <itunes:duration>8:58</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-26 — Wall Street claws back a 3% plunge as Washington unveils new tariffs, Houthis strike at Saudi oil, Liverpool cruise in Bruges</title>
-      <description>Hot US inflation, AI credit worries and a fresh round of proposed US tariffs sent the S&amp;P 500 down more than 3 per cent before it recovered almost all of it, while Nvidia's credit rating was put on watch and Asian markets bounced overnight. The Houthis claim a strike on Saudi Arabia's Ras Tanura refinery, and Putin vows retaliation for Ukrainian refinery attacks. In cyber, a critical VMware vCenter zero-day exploited since September. In sport, Liverpool win 3-0 at Club Brugge and Manchester United draw in Lisbon.
-
-Sources:
-https://www.bbntimes.com/global-economy/s-p-500-falls-to-7-182-78-as-bargain-hunters-rescue-wall-street-ahead-of-thanksgiving
-https://www.wral.com/news/ap/94fdb-how-major-us-stock-indexes-fared-wednesday-11-25-2026/
-https://www.cnbc.com/2026/11/24/stock-market-today-live-updates-.html
-https://www.cnbc.com/2026/11/26/stock-markets-today-.html
-https://www.ad-hoc-news.de/boerse/news/marktberichte/ftse-100-closes-0-38-prozent-lower-as-tech-turbulence-returns/70554551
-https://za.investing.com/news/stock-market-news/sp-global-places-nvidia-rating-on-creditwatch-negative-on-rising-management-and-governance-risks-4597377
-https://www.koreatimes.co.kr/economy/20261126/bok-raises-key-rate-by-quarter-point-to-325-as-inflation-concerns-mount
-https://globalimportblog.bakermckenzie.com/2026/11/25/us-ustr-proposes-section-301-tariffs-on-14-economies-over-structural-excess-capacity/
-https://www.koreatimes.co.kr/world/20261126/us-proposes-tariffs-over-excess-production-retains-15-cap-for-korea-japan-eu
-https://thenextweb.com/news/new-tariffs-14-trading-partners-china-eu-section-301-excess-capacity
-https://en.bloomingbit.io/feed/news/125269
-https://www.thenationalnews.com/news/gulf/2026/11/25/yemens-houthis-say-they-attacked-saudi-arabias-ras-tanura-refinery/
-https://www.al-monitor.com/originals/2026/11/yemens-houthis-say-they-attacked-saudi-arabias-ras-tanura-refinery
-https://www.cnbc.com/2026/11/25/ukraine-putin-russia-oil-refinery-attacks.html
-https://thehill.com/policy/international/6243656-ukraine-russia-oil-refinery-attacks/
-https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt/
-https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/
-https://www.resultsense.com/news/2026-11-25-ncsc-agentic-ai-attacks-rise/
-https://www.liverpoolfc.com/news/match-report-liverpool-brugge-champions-league-isak-wirtz
-https://skysports.com/football/sporting-lisbon-vs-manchester-united/5722422440954158232
-https://www.bundesliga.com/en/bundesliga/news/losc-lille-metropole-bayern-munich-match-report-highlights-matchday-5-40149
-https://www.nba.com/news/emirates-nba-cup-2026-live-updates-november-25</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-11-26.mp3" length="4226511" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>8:48</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
