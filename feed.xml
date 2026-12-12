@@ -11,7 +11,38 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Fri, 11 Dec 2026 06:06:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:06:06 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-12 — Putin agrees holiday ceasefire, oil slides on Iran hopes, Cyber Command breached</title>
+      <description>Donald Trump says Vladimir Putin has agreed to a New Year and Orthodox Christmas ceasefire in Ukraine and the war's largest prisoner exchange, after a deadly day of attacks. Oil falls nearly 6 per cent on Iran de-escalation hopes as Wall Street steadies and UK GDP flatlines in October. NBC reports a breach of two US Cyber Command networks, CISA flags exploited Palo Alto and Fortinet flaws, and a Premier League weekend preview.
+
+Sources:
+https://cnbc.com/2026/12/10/stock-market-today-live-updates.html
+https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/
+https://techflowpost.com/en-US/article/36142/us-stocks-dec-12-oil-plunges-6-chip-stocks-rebound-broadcom-up-8-72
+https://news-usa.today/oil-prices-fell-nearly-5-on-us-and-israel-political-shifts-toward-iran-de-escalation/
+https://invezz.com/ca/news/2026/12/11/oil-price-falls-4percent-on-iran-peace-hopes-but-a-supply-crisis-is-far-from-over/
+https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026
+https://www.itv.com/news/2026-12-11/uk-economy-flatlines-in-october-with-no-growth-recorded
+https://finance.yahoo.com/markets/world-indices/articles/london-ftse-100-drops-near-090112890.html
+https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/
+https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire
+https://kyivindependent.com/
+https://al-monitor.com/originals/2026/12/eisenkot-promises-heal-israel-divide-netanyahu-set-exit
+https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/
+https://thenextweb.com/news/cyber-command-hacked-pentagon-software-factories-offline
+https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog
+https://socradar.io/blog/fortimanager-cve-2026-147577-pan-os-cve-2026-0342-exploited/
+https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/
+https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-12-14-december-2026/
+https://www.footballwebpages.co.uk/premier-league/20261212
+https://mb.com.ph/2026/12/09/wembanyama-powers-spurs-past-grizzlies-sets-up-nba-cup-finals-showdown-vs-celtics</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-12.mp3" length="4064418" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>8:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-11 — Eisenkot ousts Netanyahu, Wall Street sinks 3 per cent, F5 zero-day under attack</title>
       <description>Gadi Eisenkot is sworn in as Israel's prime minister after a 58 to 50 Knesset vote ends the Netanyahu era. Wall Street suffers a broad selloff a day after the Fed's hike, dragging Asia lower, with UK GDP due this morning. Putin gives no timeline for ending the war in Ukraine, F5 and Microsoft flaws are under active attack, and Bournemouth's perfect Europa League run ends.
@@ -493,44 +524,6 @@ https://www.skysports.com/rugby-union/news/13615041/nations-championship-fixture
       <guid isPermaLink="false">morning-brief-2026-11-28</guid>
       <pubDate>Sat, 28 Nov 2026 07:00:00 +0000</pubDate>
       <itunes:duration>9:29</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-27 — Europe rallies as tariff fears ease and Altria eyes Imperial Brands, EU summit stalls on Ukraine loan, Eagles stun Cowboys</title>
-      <description>The FTSE 100 jumped 1.75 per cent and the Stoxx 600 1.8 per cent as Washington signalled new tariffs would be capped at existing deal levels, Imperial Brands soared 13 per cent on Altria bid interest, and Asian chip stocks extended their rebound ahead of a half-day Black Friday session on Wall Street. EU leaders failed to agree a 45 billion euro loan for Ukraine or the next seven-year budget, Zelensky warned of a major Russian attack on the power grid, and Houthi missiles were fired at Riyadh. In cyber, five Mitel MiCollab flaws exploited as zero-days, 1Password customer data stolen via a hacked GitHub account, and FinCEN systems offline. In sport, wins for Palace, Bournemouth and Brighton in Europe, and a record Thanksgiving collapse for Dallas.
-
-Sources:
-https://finance.yahoo.com/markets/world-indices/articles/european-stocks-end-higher-easing-174244569.html
-https://www.investing.com/news/economy-news/european-stocks-rally-as-tech-and-banks-rebound-tariff-fears-ease-5052228
-https://finance.yahoo.com/quote/%5EFTSE/
-https://www.marketscreener.com/news/japan-s-nikkei-rises-as-dip-buyers-scoop-up-ai-stocks-ce7851d8df8bf624
-https://longbridge.com/en/news/306963239
-https://www.nationpress.com/business/kospi-jumps-224percent-as-chip-stocks-rebound
-https://koreatimes.co.kr/economy/20261126/kospi-edges-up-despite-bok-rate-hike
-https://www.fxbrokertrust.com/insights/tokyo-core-inflation-hits-29-fuelling-boj-december-rate-hike-bets
-https://beincrypto.com/sp-500-futures-black-friday-nvidia/
-https://finimize.com/content/imperial-brands-jumps-as-altria-weighs-a-bid
-https://leprivatebanker.com/2026/11/27/imperial-brands-posts-biggest-gain-since-1999-as-altria-weighs-all-cash-bid-and-japan-tobacco-studies-a-joint-deal/
-https://tradingeconomics.com/commodity/brent-crude-oil
-https://www.washingtontimes.com/news/2026/nov/26/eu-leaders-split-budget-spending-49-billion-loan-ukraine/
-https://www.france24.com/en/europe/20261126-eu-leaders-face-showdown-over-ukraine-funding-as-divisions-deepen
-https://washingtontimes.com/news/2026/nov/26/volodymyr-zelenskyy-warns-imminent-major-russian-attack-ukraines
-https://kyivpost.com/post/91302
-https://bernama.com/en/world/news.php?id=2639624
-https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/
-https://securityonline.info/cisa-kev-catalog-micollab-juniper-danfoss/
-https://thenextweb.com/news/1password-breach-github-account-customer-data
-https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html
-https://www.uefa.com/uefaeuropaleague/news/02ab-222a8b7281ee-613f6f283146-1000--europa-league-matchday-5-highlights-and-round-up-bournemou/
-https://www.the42.ie/europa-league-results-4-7239497-Nov2026/
-https://www.skysports.com/football/brighton-and-hove-albion-vs-cs-universitatea-craiova/report/577942
-https://www.nfl.com/news/thanksgiving-tripleheader-what-we-learned-from-bears-lions-eagles-cowboys-chiefs-bills
-https://bvmsports.com/2026/11/25/2026-qatar-grand-prix-preview-schedule-tires-and-title-standings/
-https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-27-29-november-2026/</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-11-27.mp3" length="4307148" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>8:58</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
