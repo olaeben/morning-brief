@@ -11,7 +11,43 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sat, 12 Dec 2026 06:06:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:06:13 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-13 — Ceasefire hopes shadowed by Kyiv car bomb, Eisenkot weighs Iran, Joshua beats Fury</title>
+      <description>A weekend edition. Ukraine's promised holiday ceasefires and record prisoner swap are overshadowed by a car bomb in Kyiv that killed a senior general, while Israel's new prime minister Gadi Eisenkot is reportedly pressed by Benjamin Netanyahu to strike Iran. Wall Street ends a bruising week with a tech-led bounce as oil slides to its lowest since August, ahead of UK jobs, inflation and a Bank of England decision. HashiCorp's Terraform cloud stays offline after a breach, Microsoft's Exchange zero-day remains unpatched, Manchester City and Chelsea share six goals, and Anthony Joshua beats Tyson Fury in Cardiff.
+
+Sources:
+https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/
+https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong
+https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/
+https://cbonds.com/news/4227189/
+https://global-view.com/week-in-review-ai-funding-jitters-fed-hike-oil/
+https://journalarta.com/en/2026/12/11/ftse-100-closes-0-89-lower-as-bank-losses-oil-slide-and-flat-uk-gdp-weigh/
+https://www.hl.co.uk/shares/stock-market-news/market-reports/london-close-stocks-erase-early-gains,-end-week-lower
+https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/
+https://www.upi.com/Top_News/US/2026/12/12/trump-putin-holiday-ceasefire/3581797094655/
+https://www.pbs.org/newshour/world/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20
+https://www.cbc.ca/news/world/car-bombing-ukraine-9.7457252
+https://www.timesofisrael.com/report-eisenkot-met-top-security-chiefs-for-briefing-apparently-focused-on-iran/
+https://www.iranintl.com/en/202612113459
+https://www.middleeasteye.net/live-blog/live-blog-update/handover-meeting-netanyahu-urges-eisenkot-attack-iran-immediately
+https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war
+https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/
+https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W
+https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html
+https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/
+https://www.nbcsports.com/soccer/live/manchester-city-vs-chelsea-live-updates-score-goals-highlights-stats-2026-december-12
+https://www.mancity.com/news/mens/manchester-city-v-chelsea-match-report-12-december-2026-63932691
+https://www.skysports.com/football-scores-fixtures/2026-12-13
+https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-12-14-december-2026/
+https://www.nacionale.com/en/articles/fury-vs-joshua-scorecards-judges-why-decision-controversial
+https://www.nba.com/news/emirates-nba-cup-championship-spurs-celtics-live-updates</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-13.mp3" length="4288868" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>8:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-12 — Putin agrees holiday ceasefire, oil slides on Iran hopes, Cyber Command breached</title>
       <description>Donald Trump says Vladimir Putin has agreed to a New Year and Orthodox Christmas ceasefire in Ukraine and the war's largest prisoner exchange, after a deadly day of attacks. Oil falls nearly 6 per cent on Iran de-escalation hopes as Wall Street steadies and UK GDP flatlines in October. NBC reports a breach of two US Cyber Command networks, CISA flags exploited Palo Alto and Fortinet flaws, and a Premier League weekend preview.
@@ -494,36 +530,6 @@ https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-qualifying-re
       <guid isPermaLink="false">morning-brief-2026-11-29</guid>
       <pubDate>Sun, 29 Nov 2026 07:00:00 +0000</pubDate>
       <itunes:duration>8:06</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-28 — Wall Street books its best week in years, hackers breach US Air Force cloud, Forest beat Chelsea</title>
-      <description>US stocks capped a powerful rebound week led by AI and chip names, with the FTSE 100 and Europe also higher. Reuters reports the US pushed Iraq and Venezuela to consider leaving OPEC ahead of Sunday's OPEC plus meeting, while EU leaders failed to agree a 45 billion euro Ukraine loan. In cyber, the US Air Force's Cloud One platform has reportedly been breached, SAP confirms a GitHub-related incident and a Drupal installer flaw is under attack. In sport, Nottingham Forest beat Chelsea 3-2 and Ireland beat Australia 38-14.
-
-Sources:
-https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026
-https://www.marketscreener.com/news/uk-s-ftse-100-ends-week-in-green-as-mining-shares-rally-ce7851d9de8fff25
-https://www.marketscreener.com/news/european-shares-log-strong-weekly-gains-markets-await-spanish-election-ce7851d9de81f12d
-https://squawknews.com/news/988547-asian-markets-close-higher-nikkei-225-2-11-hang-seng-3-29-shanghai-composite-3-74-kosp
-https://mlq.ai/news/brent-settles-12-lower-at-9544-but-logs-a-weekly-gain-before-opec/
-https://kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm
-https://www.investing.com/news/commodities-news/exclusiveus-pushed-venezuela-iraq-to-consider-leaving-opec-sources-say-5052970
-https://www.kyivpost.com/post/91403
-https://ukrinformsubscription.substack.com/p/newsletter-27112026
-https://www.cnbc.com/2026/11/26/trump-nato-rutte-russia-ukraine-war.html
-https://www.taipeitimes.com/News/taiwan/archives/2026/11/28/2003868539
-https://www.militarytimes.com/news/your-military/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/
-https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/
-https://www.it-connect.tech/drupal-critical-flaw-exploited-patch-cve-2026-136716-now/
-https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/
-https://www.skysports.com/football/nottingham-forest-vs-chelsea/report/559562
-https://www.espn.co.uk/football/match/_/gameId/401879225
-https://www.vavel.com/en/rugby/2026/11/27/1281004-ireland-vs-australia-live-rugby-score-updates-tries-and-live-result-in-nations-championship.html
-https://www.skysports.com/rugby-union/news/13615041/nations-championship-fixtures-france-to-play-south-africa-in-final-as-england-face-new-zealand-rematch-plus-ireland-vs-australia</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-11-28.mp3" length="4550194" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-11-28</guid>
-      <pubDate>Sat, 28 Nov 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>9:29</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
