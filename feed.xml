@@ -11,7 +11,43 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Mon, 14 Dec 2026 06:05:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:06:19 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-15 — AI sell-off sinks Kospi, Burnham confronts Putin at G20, Etherscan breached via IIS flaws</title>
+      <description>Asian chip stocks tumble after Wall Street falls more than one per cent and Oracle's strong quarter is overshadowed by a shrinking backlog, with UK jobs data out this morning. At the G20 in Miami, Andy Burnham tells Vladimir Putin he alone can end the war, as Iran and the US trade claims over mines and the blockade, and an earthquake in north-west China kills at least 61. Etherscan says attackers exploited the NemesIIS and IIS2Bleed flaws, AJ Bell confirms some customer data was accessed, CISA flags an exploited Vite bug, and Hull beat Tottenham to go sixth.
+
+Sources:
+https://www.investing.com/news/economy-news/trading-day-ai-gloom-thickens-5085998
+https://ceoeconomy.com/article/nyse-market-close-2026-12-14
+https://www.france24.com/en/live-news/20261215-asian-stocks-track-wall-st-losses-on-persistent-ai-worries
+https://www.fxstreet.com/news/asian-stocks-slide-on-ai-concerns-and-fed-rate-hike-bets-kospi-leads-losses-202612150421
+https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html
+https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat
+https://wisevoter.com/world/uk/2026/12/14/ftse-100-closes-lower-metal-prices
+https://tradingeconomics.com/commodity/brent-crude-oil
+https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment
+https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20
+https://gvwire.com/2026/12/14/divisions-over-war-in-ukraine-show-as-putin-addresses-g20-summit/
+https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda
+https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639
+https://www.theamericanconservative.com/iran-war-day-283-centcom-says-it-struck-blockade-violating-tanker/
+https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china
+https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39
+https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html
+https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack
+https://cyberpress.org/cisa-vite-vulnerability/
+https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/
+https://therecord.media/akira-ransomware-takedown
+https://www.tottenhamhotspur.com/match/2645340/hull-city-tottenham-hotspur?tab=overview
+https://www.skysports.com/football-scores-fixtures/2026-12-14
+https://www.skysports.com/darts/news/13623753/world-darts-championship-michael-smith-sets-alexandra-palace-alight-as-rob-cross-ross-smith-also-progress
+https://www.ecb.co.uk/news/4618999/all-you-need-to-know-about-england-mens-test-tour-of-south-africa</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-15.mp3" length="4597227" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>9:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-14 — Asia bounces as central bank week begins, Iran's mine claims denied, Villa hit Coventry for six</title>
       <description>Asian shares rally after Friday's tech rebound on Wall Street, with Oracle results tonight and the Bank of England, ECB and Bank of Japan all expected to hike this week. Iran claims five tankers hit mines in the Strait of Hormuz, which US Central Command calls false, as Israel's new prime minister Gadi Eisenkot holds his first security meeting and G20 leaders gather in Miami. Microsoft IIS and ASP.NET flaws remain under active attack, Woolworths in Australia stays offline after a cyber attack, and Arsenal stay top while Aston Villa win six-nil at Coventry.
@@ -495,41 +531,6 @@ https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-ca
       <guid isPermaLink="false">morning-brief-2026-12-01</guid>
       <pubDate>Tue, 01 Dec 2026 07:00:00 +0000</pubDate>
       <itunes:duration>8:34</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-30 — Spain swings right as Sánchez concedes, Kospi tops 5,000, Zelensky offers a front-line ceasefire, Arsenal and City share four goals</title>
-      <description>Spain's People's Party won Sunday's general election and, with Vox, has a majority in Congress, ending eight years of Pedro Sánchez. Asian markets extended Wall Street's best week in over a year, with the Kospi back above 5,000, while OPEC plus pushed its 2027 quota decision to June. Zelensky says Ukraine is ready for a ceasefire on the current front line, and Netanyahu's unity talks with Eisenkot have collapsed. In cyber, the DWP's online benefits portals remain offline; in sport, Arsenal drew 2-2 with Manchester City and Kimi Antonelli won in Qatar.
-
-Sources:
-https://edition.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl
-https://www.catalannews.com/politics/item/spanish-election-results-november-29-2026
-https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains
-https://www.post-gazette.com/business/personal-finance/stock-markets-today-november-27-2026-2KMWD23HNN7BAM2FQEDY3KOQKU/
-https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-184551517.html
-https://journalarta.com/en/2026/11/30/asia-stock-market-today-nikkei-and-asx-200-climb-after-wall-street-rally/
-https://www.gurufocus.com/news/9229468/kospi-tops-5000-as-sk-hynix-000660-and-samsung-005930-lead-rally
-https://invezz.com/news/2026/11/30/sk-hynix-stock-surges-outperforms-samsung/
-https://www.fxleaders.com/news/2026/11/29/wti-and-brent-crude-oil-prices-extend-as-opec-delays-2027-production-targets/
-https://www.babypips.com/analysis/headline-opec-meeting-no-change-oil-move-2026-11-30
-https://fxnx.com/en/blog/economic-calendar-monday-30-november-2026-jpy-boj-gov-ueda
-https://www.livetradingnews.com/the-week-ahead-on-wall-street-30-november-2026-the-bounce-is-under-way
-https://www.kyivpost.com/post/91521
-https://abcnews.com/International/wireStory/israel-unity-government-prospect-fizzles-netanyahu-eisenkot-talks-138511807
-https://jta.org/2026/11/29/israel/eisenkot-pushes-to-meet-dec-6-deadline-to-form-government-as-netanyahu-unity-talks-falter
-https://statusisdown.com/en/articles/dwp-confirms-cyber-attack-online-services-offline-november-2026
-https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/
-https://wfla.com/news/national/white-house-says-air-force-cyber-breach-did-not-affect-critical-operations
-https://1password.com/blog/update-on-nov-2026-security-incident
-https://www.aljazeera.com/sports/2026/11/29/arsenal-survive-var-controversy-to-rescue-stormy-2-2-draw-with-man-city
-https://www.mancity.com/news/mens/arsenal-v-city-november-29-premier-league-match-report-63931564
-https://www.footballwebpages.co.uk/premier-league
-https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT
-https://www.nfl.com/scores</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-11-30.mp3" length="4495318" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>9:22</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
