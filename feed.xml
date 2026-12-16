@@ -11,7 +11,51 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Tue, 15 Dec 2026 06:06:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:07:09 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-16 — Dow wipes out its 2026 gains, record Russia-Ukraine prisoner swap, MetLife discloses breach</title>
+      <description>The Dow falls almost 800 points and erases its gains for the year as hot core producer prices revive Fed rate-hike fears, Asia follows lower, and UK inflation figures land this morning ahead of Thursday's Bank of England decision. Russia and Ukraine begin the biggest prisoner swap of the war, the G20 in Miami ends with the Doral Declaration, and Iran says it is moving to break the US naval blockade. MetLife discloses a breach of its US group benefits portals, CISA flags an exploited VMware vCenter flaw, and Manchester City thrash ten-man Bradford to reach the Carabao Cup semi-finals.
+
+Sources:
+https://signalpostnews.com/stock-market-today-december-15-2026-dow-erases-2026-gains
+https://usnewsamerica.com/dow-falls-786-points-to-47713-51-on-december-15-as-the-sp-500-drops-1-30-percent-and-the-dow-turns-negative-for-2026/
+https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/
+https://www.marketscreener.com/news/dow-nasdaq-erase-2026-gains-as-nvidia-hits-fresh-low-for-the-year-ce7850dfdd8df526
+https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/
+https://www.beaumontenterprise.com/news/world/article/asian-stocks-are-mixed-after-losses-in-major-22583447.php
+https://www.icmarkets.com.au/blog/us-stock-futures-fall-as-market-losses-deepen-16th-december-2026-ic-markets/
+https://www.stl.news/stock-market-today-update-december-16-2026-1230-am-et/
+https://proactiveinvestors.com/companies/news/1103547/markets-live-london-stocks-drop-at-midday-as-weak-uk-jobs-data-weighs-on-banks-1103547.html
+https://www.lbc.co.uk/article/71216646077f4ff68190eb4100abcdf0-5HjdpXD_2/
+https://www.aol.co.uk/articles/uks-jobless-rate-increases-4-075034000.html
+https://fxstreet.com/news/pound-sets-a-new-low-on-doubtful-pay-data-ahead-of-the-boe-202612152225
+https://investinglive.com/news/uk-inflation-to-offer-one-last-test-for-the-boe-before-tomorrow
+https://www.financecalendar.com/event/uk-cpi-inflation-december-2026/
+https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war
+https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195
+https://www.nbcnews.com/world/russia/ukraine-russia-execute-largest-prisoner-swap-war-us-brokered-deal-rcna614676
+https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026/
+https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/
+https://www.foxnews.com/live-news/g20-summit-miami-trump-putin-ukraine-december-14
+https://www.arabnews.com/middle-east/iran-taking-concrete-steps-to-break-us-blockade-top-security-official-rezaei-says-3016611
+https://gulfnews.com/world/mena/trump-says-irans-seaborne-crude-oil-exports-down-to-zero-1.500785381
+https://www.newsnationnow.com/world/us-iran-war-kuwait-air-base-strike-strait-of-hormuz/
+https://www.investing.com/news/stock-market-news/metlife-reveals-data-breach-as-cyber-hacks-surge-5087139
+https://www.insurancebusinessmag.com/us/news/benefits/metlife-data-breach-exposes-us-group-benefits-portals-601161.aspx
+https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog
+https://securityonline.info/cisa-kev-catalog-vmware-vcenter-onlyoffice/
+https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/
+https://www.ans.org/news/article-8664/nuclear-energy-agencies-among-targets-in-cybersecurity-incidents/
+https://citisportsonline.com/2026/12/man-city-hand-10-man-bradford-a-5-0-beating-to-reach-carabao-cup-semis/
+https://www.efl.com/news/2026/december/15/how-to-watch-every-carabao-cup-quarter-final-game-on-sky-sports-this-week/
+https://www.lohsports.com/post/2026-27-premier-league-roundup-gameweek-15
+https://www.pdc.tv/news/2026/december/15/2026-27-paddy-power-world-darts-championship---day-five-latest/</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-16.mp3" length="4008749" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>8:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-15 — AI sell-off sinks Kospi, Burnham confronts Putin at G20, Etherscan breached via IIS flaws</title>
       <description>Asian chip stocks tumble after Wall Street falls more than one per cent and Oracle's strong quarter is overshadowed by a shrinking backlog, with UK jobs data out this morning. At the G20 in Miami, Andy Burnham tells Vladimir Putin he alone can end the war, as Iran and the US trade claims over mines and the blockade, and an earthquake in north-west China kills at least 61. Etherscan says attackers exploited the NemesIIS and IIS2Bleed flaws, AJ Bell confirms some customer data was accessed, CISA flags an exploited Vite bug, and Hull beat Tottenham to go sixth.
@@ -503,34 +547,6 @@ https://www.nba.com/game/nyk-vs-chi-0022600322</description>
       <guid isPermaLink="false">morning-brief-2026-12-02</guid>
       <pubDate>Wed, 02 Dec 2026 07:00:00 +0000</pubDate>
       <itunes:duration>9:45</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-12-01 — Alphabet leads a tech rebound as Vistry collapses, Kim Jong Un in Beijing, vCenter zero-day hit by spies</title>
-      <description>Wall Street ends a losing November on a tech-led bounce, while Vistry's surprise cash call sinks UK housebuilders and Ueda stirs talk of a December Bank of Japan hike. Kim Jong Un makes a state visit to Beijing, Israel approves a first pilot of the Gaza stabilisation force, and Duterte pleads not guilty at the ICC. In cyber, a VMware vCenter zero-day exploited since September, an unpatched Cacti flaw under attack and SAP's GitHub incident. In sport, Carolina rout Tampa Bay and the Premier League goes midweek.
-
-Sources:
-https://www.cnbc.com/2026/12/01/us-dollar-euro-forex-data-federal-reserve.html
-https://www.benzinga.com/trading-ideas/movers/26/11/63718102/alphabet-stock-rallies-6-whats-driving-the-gains
-https://live.euronext.com/en/financial-news/uk-housebuilder-vistrys-shares-slump-after-surprise-cash-call-bigger-loss-warning
-https://www.brecorder.com/news/40451283/boj-chief-signals-strong-chance-of-december-rate-hike
-https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html
-https://www.timesofisrael.com/israel-approves-initial-deployment-of-international-force-in-gaza-after-us-pressure/
-https://kyivindependent.com/ukraine-repels-russian-mechanized-assault-in-zaporizhzhia-oblast-military-says
-https://thediplomat.com/2026/12/former-philippine-president-duterte-pleads-not-guilty-as-icc-trial-opens/
-https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/
-https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/
-https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html
-https://www.esecurityplanet.com/threats/news-sap-cyberattack-source-code-security-incident/
-https://icelandreview.com/news/reykjavik-cyberattack-ransomware-likely-target
-https://www.buccaneers.com/news/panthers-vs-bucs-mnf-game-blog-week-12-2026
-https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/
-https://www.skysports.com/premier-league
-https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-01.mp3" length="4110714" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>8:34</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
