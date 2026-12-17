@@ -11,7 +11,53 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Wed, 16 Dec 2026 06:07:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:05:49 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-17 — Bank of England decision day, Iran sets Hormuz tankers ablaze, Nvidia sparks a Wall Street rebound</title>
+      <description>The Bank of England decides on rates at noon after UK inflation held at 3.6 per cent, with markets leaning towards a hike to 4.25 per cent. Iran's Revolutionary Guards say four tankers are burning in the Strait of Hormuz and declare a new phase of control, pushing Brent above 88 dollars, while Wall Street rebounds on Nvidia and Asia follows. Kyiv is hit during the record prisoner swap, Brazil, Canada and Mexico launch a trilateral pact, CISA adds 22 exploited flaws to its catalogue, and Liverpool and Crystal Palace reach the Carabao Cup semi-finals.
+
+Sources:
+https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026
+https://generationmoney.co.uk/news/uk-inflation-november-2026/
+https://stockanalysis.com/news/uk-inflation-november-2026/
+https://www.globalbankingandfinance.com/boe-hold-rates-4-00-december-17-narrow-majority-economists/
+https://www.khaleejtimes.com/business/goldman-sachs-expects-boe-to-hike-rates-this-week-hold-likely-in-2027-2
+https://live.euronext.com/en/financial-news/ftse-100-falls-1-ahead-boe-rate-decision
+https://www.share-talk.com/ftse-100-drops-108-points-ahead-of-interest-rate-decision/
+https://www.marketscreener.com/news/ftse-100-falls-as-uk-business-growth-slows-ce7850dfd08dff27
+https://www.bnnbloomberg.ca/markets/2026/12/16/world-stocks-fall-after-losses-in-major-technology-stocks-deepen-on-wall-street/
+https://www.washingtontimes.com/news/2026/dec/16/wall-street-higher-nvidia-leads-way-day-dow-lost-gain-2026/
+https://portfolio-terminal.com/markets/stock-market-close/december-16-2026
+https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/
+https://investinglive.com/news/investinglive-americas-fx-news-wrap-16-dec-nasdaq-rebounds-as-the-dollar-yields-and-oil-climb/
+https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-led-tech-050624415.html
+https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf/
+https://www.usnews.com/news/world/articles/2026-12-16/iran-says-oil-tankers-on-fire-in-hormuz-announces-new-phase-of-management
+https://www.iranintl.com/en/202612162767
+https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks
+https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421
+https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/
+https://www.worthynews.com/119817-russian-attacks-ukraine-prisoner-exchange
+https://kyivindependent.com/5-injured-in-attack-on-russias-perm-gunpowder-factory-reportedly-on-fire/
+https://www.yahoo.com/news/world/articles/brazil-canada-mexico-agree-deepen-232538184.html
+https://www.geo.tv/latest/695227-brazil-canada-and-mexico-launch-trilateral-alliance-on-trade-and-organised-crime-at-trump-hosted-g20
+https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog
+https://mlq.ai/news/cisa-adds-22-exploited-flaws-in-one-day-giving-agencies-until-dec-19/
+https://windowsforum.com/news/cisa-adds-iis2bleed-and-21-other-exploited-flaws-to-kev-patch-windows-servers.457275/
+https://securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability
+https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html
+https://bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks
+https://www.thejournal.ie/carabao-cup-quarter-final-results-2-7261678-Dec2026/
+https://www.safc.com/news/2026/december/16/sunderland-exit-carabao-cup-at-quarter-final-stage/
+https://www.espn.com/cricket/scores
+https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title
+https://www.nba.com/watch/video/game-recap-spurs-106-raptors-93-dec-16?plsrc=nba&amp;collection=2026-27-game-recaps</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-17.mp3" length="4467636" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>9:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-16 — Dow wipes out its 2026 gains, record Russia-Ukraine prisoner swap, MetLife discloses breach</title>
       <description>The Dow falls almost 800 points and erases its gains for the year as hot core producer prices revive Fed rate-hike fears, Asia follows lower, and UK inflation figures land this morning ahead of Thursday's Bank of England decision. Russia and Ukraine begin the biggest prisoner swap of the war, the G20 in Miami ends with the Doral Declaration, and Iran says it is moving to break the US naval blockade. MetLife discloses a breach of its US group benefits portals, CISA flags an exploited VMware vCenter flaw, and Manchester City thrash ten-man Bradford to reach the Carabao Cup semi-finals.
@@ -511,42 +557,6 @@ https://www.espn.co.uk/nba/schedule</description>
       <guid isPermaLink="false">morning-brief-2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 07:00:00 +0000</pubDate>
       <itunes:duration>8:34</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-12-02 — Warren Buffett dies at 96, Iran's Hormuz attacks send oil soaring, Schumer sees off a challenge</title>
-      <description>Warren Buffett, the investor who built Berkshire Hathaway, has died at 96, while Wall Street opened December with a chip-led rally after reports that President Trump is weighing a government stake in Nvidia. Oil jumped nearly five per cent as Iran renewed attacks on shipping in the Strait of Hormuz, Russia struck Kyiv again and Chuck Schumer was re-elected Senate Democratic leader. In cyber, CISA flags exploited flaws in Rejetto HFS and TYPO3, and a WP Rocket bug is under attack. In sport, Coventry beat Ipswich and Arsenal and Liverpool play tonight.
-
-Sources:
-https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758
-https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96
-https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093
-https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-1-075900786.html
-https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html
-https://www.local10.com/business/2026/12/01/asian-stocks-mostly-rise-after-a-tech-led-rebound-on-wall-street/
-https://www.marketscreener.com/news/ftse-100-closes-at-two-week-high-on-gains-in-commodities-banks-ce7851dfd18aff27
-https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang
-https://en.oninvest.com/article/oil-prices-rise-nearly-5-iran-resumes-attacks-on-ships-in-the-strait-of-hormuz
-https://www.kitco.com/charts/gold
-https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar
-https://www.yahoo.com/news/us/articles/iran-live-updates-centcom-claims-094954861.html
-https://politicalwire.com/2026/12/01/iran-attacks-the-fleet-of-tugboats-keeping-hormuz-open/
-https://www.themoscowtimes.com/2026/12/01/russian-drone-and-missile-strikes-kill-4-in-kyiv-a812419
-https://english.alarabiya.net/News/world/2026/12/01/kyiv-closes-bridges-to-traffic-as-ukraine-prepares-for-russian-strikes
-https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen
-https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html
-https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/
-https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/
-https://www.securityweek.com/
-https://github.com/SecOpsNews/news/issues/77685
-https://www.skysports.com/football/coventry-city-vs-ipswich-town/report/559568
-https://gogunnerfc.com/arsenal-december-2026-fixtures/
-https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-panthers-crush-bucs-38-20
-https://www.nba.com/game/nyk-vs-chi-0022600322</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-02.mp3" length="4683249" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>9:45</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
