@@ -11,7 +11,44 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Fri, 18 Dec 2026 06:06:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:05:32 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-19 — Wall Street's three-day rally, Iran defies the blockade, 1Password's fake job interview hack</title>
+      <description>US stocks close a strong week with a third straight gain as Micron's warning cools chipmakers, while the FTSE rises on Melrose bid interest and surprisingly firm UK retail sales. Iran vows to break the US naval blockade as Qatar keeps mediating, and Zelensky pushes for an unbroken holiday ceasefire. 1Password traces its November breach to a fake job interview, Deloitte notifies staff of a payroll data theft, and a big Premier League Saturday includes Liverpool against Spurs.
+
+Sources:
+https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html
+https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html
+https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026
+https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970
+https://www.lbc.co.uk/article/0e33d2ba5f42495bb2b258d3f8e9a23d-5HjdpgC_2/
+https://www.share-talk.com/ftse-100-rises-89-points-as-oil-stocks-lift-london-market/
+https://stockanalysis.com/news/uk-retail-sales-november-2026/
+https://uk.finance.yahoo.com/news/uk-retail-sales-unexpectedly-climb-110359765.html
+https://finimize.com/content/mtu-weighs-a-bid-for-melrose-industries
+https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/
+https://www.nationthailand.com/business/trading-investment/40074806
+https://www.thenationalnews.com/news/mena/2026/12/18/qatari-pm-says-mediation-efforts-between-us-and-iran-continuing/
+https://www.newarab.com/news/iran-orders-military-break-us-blockade-qatar-pushes-talks
+https://www.aninews.in/news/world/middle-east/araghchi-says-no-serious-negotiation-underway-rules-out-deal-until-us-admits-defeat20261218124046/
+https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia
+https://france24.com/en/live-news/20261218-ukraine-hits-crimea-bridge-to-russia-with-fresh-strike
+https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house
+https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/
+https://www.techradar.com/pro/security/1password-says-its-recent-security-breach-was-caused-by-an-employee-accepting-a-fake-job-interview
+https://bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info
+https://abcnews.com/US/wireStory/customer-data-2-state-health-exchanges-exposed-after-139046846
+https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog
+https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-19-21-december-2026/
+https://www.icc-cricket.com/tournaments/world-test-championship/news/australia-fight-to-keep-new-zealand-in-check-in-adelaide
+https://skysports.com/darts/news/13625346/world-darts-championship-michael-van-gerwen-beats-jose-marques-to-reach-second-round-as-fallon-sherrock-loses-to-keane-barry
+https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-19.mp3" length="4400814" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>9:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-18 — Bank of England's surprise hold, record Hormuz tanker strikes, Nvidia powers Wall Street surge</title>
       <description>The Bank of England holds rates at 4 per cent on a 5-4 vote, defying market bets on a hike, while the Bank of Japan raises to 1.5 per cent. Iran strikes a record eight tankers in 24 hours as Brent nears 90 dollars, and Wall Street surges on chip stocks before Micron slips after hours. Alberta confirms citizen data was stolen, CISA flags a maximum-severity Cisco firewall flaw, Everton reach the Carabao Cup semi-finals and Gerwyn Price crashes out at Alexandra Palace.
@@ -536,39 +573,6 @@ https://www.nba.com/game/phi-vs-atl-0022601202/box-score</description>
       <guid isPermaLink="false">morning-brief-2026-12-05</guid>
       <pubDate>Sat, 05 Dec 2026 07:00:00 +0000</pubDate>
       <itunes:duration>8:10</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-12-04 — Bitcoin crashes on an NSA encryption warning, Huang grilled by the Senate, Russia hits a Kyiv shopping centre</title>
-      <description>Bitcoin suffered its worst day since February after US security agencies urged a faster move to quantum-proof encryption, while cybersecurity stocks rallied and the FTSE 100 notched another record close. Jensen Huang acknowledged before the Senate that Nvidia chips have been smuggled into China. Russia struck a Kyiv shopping centre as Germany summoned Moscow's ambassador, Iran claims more tankers have hit mines in Hormuz, and Newcastle deepened Manchester United's misery.
-
-Sources:
-https://www.nasdaq.com/articles/stock-market-news-dec-3-2026
-https://swingfolio.com/daily/us/2026-12-03/afternoon
-https://www.hl.co.uk/shares/stock-market-news/market-reports/london-close-ftse-100-ekes-out-new-record-after-quiet-session
-https://businessupturn.com/finance/stock-market/asian-markets/asian-markets-today-december-4-kospi-jumps-1-70-asx-200-gains-0-56-nikkei-slips-0-20/
-https://www.kitco.com/news/article/2026-12-03/gold-and-silver-rally-weak-services-hiring-offsets-resilient-us-growth
-https://edgeconsultancykw.com/commodities-wrap-3-december-2026/
-https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html
-https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony
-https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways
-https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre
-https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/
-https://www.themoscowtimes.com/2026/12/03/germany-summons-russian-ambassador-after-provocative-attack-near-embassy-in-kyiv-a812442
-https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/
-https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-03-december-2026
-https://cryptobriefing.com/bitcoin-two-year-low-nsa-quantum-warning/
-https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now
-https://therecord.media/accenture-foxconn-ransomware-cyber
-https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/
-https://breachnews.com/ransomware/nvidia-inc-ransom-leak-site-claim/
-https://www.aljazeera.com/sports/2026/12/2/newcastle-beat-manchester-united-2-1-as-premier-league-relegation-woe-grows
-https://www.premierleague.com/en/matchweek/2026_13/blog/thursday?tab=reporting
-https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-justin-tuckers-three-fgs-has-chiefs-up-9-7-at-halftime</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-04.mp3" length="3819455" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>7:57</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
