@@ -11,7 +11,48 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Tue, 22 Dec 2026 06:05:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:06:16 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-23 — Trump says no immediate Iran plan after Eisenkot talks, chip stocks slide on export bill, W3C hacked</title>
+      <description>Donald Trump says there is no immediate plan for new action against Iran after his first meeting with Israel's prime minister Gadi Eisenkot. Chip stocks sink as Congress sends an AI chip export bill to the White House and S&amp;P cuts Nvidia's credit rating, ending Wall Street's four-day winning streak. Plus Imperial Brands rejects a fourth takeover bid, the W3C resets every password after a validator hack, an exploited ServiceNow flaw, Ipswich hunt for a manager and a big night for darts' old guard at Ally Pally.
+
+Sources:
+https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
+https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html
+https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html
+https://www.forbes.com/sites/zacharyfolk/2026/12/22/nvidia-down-in-premarket-after-congress-passes-export-control-bill/
+https://www.wsbtv.com/news/business/asian-shares-are/UZFLWEGNG442JKO6Z3WVDJVPGM/
+https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-mixed-traders-weigh-033829522.html
+https://britbrief.co.uk/business/markets/ftse-100-extends-winning-run-as-oil-majors-climb.html
+https://www.ad-hoc-news.de/boerse/news/marktberichte/ftse-100-closes-0-45-prozent-higher-as-energy-stocks-lead-gains/70695607
+https://www.rte.ie/news/business/2026/1222/1603736-imperial-brands-rejects-latest-offer/
+https://www.japantimes.co.jp/business/2026/12/22/companies/imperial-rejects-jt-fourth-takeover-offer/
+https://piqmarkets.com/story/uk-third-quarter-gdp-growth-revised-down-to-0-6-ons-says
+https://www.riotimesonline.com/gold-silver-precious-metals-tuesday-december-22-2026/
+https://admiralmarkets.com/analytics/traders-blog/us-pce-and-gdp-preview-23-december-2026
+https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran
+https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes
+https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine
+https://www.rte.ie/news/world/2026/1214/1602912-ukraine-russia-ceasefire/
+https://uk.news.yahoo.com/ukraine-russia-war-latest-kyiv-041457436.html
+https://news.un.org/en/story/2026/12/1169042
+https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief
+https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html
+https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog
+https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html
+https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/
+https://www.essentiallysports.com/golf-news-four-four-zero-five-golfers-caught-in-cyber-attack-as-hackers-breach-national-handicapping-system/
+https://www.espn.co.uk/football/story/_/id/50816620/ipswich-sack-gary-oneil-premier-league
+https://heavy.com/sports/soccer/premier-league-boxing-day-2026/
+https://dartsnews.com/pdc/world-darts-championship-gary-anderson-and-raymond-van-barneveld-give-darts-old-guard-a-night-to-savour-as-ross-smith-and-van-veen-make-statement-ally-pally-wins
+https://www.live-darts.com/pdc-darts-news/pdc-world-championship/rydz-dispatches-aspinall-as-self-continues-dream-debut/
+https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-report</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-23.mp3" length="4425206" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>9:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-22 — Eisenkot meets Trump on Iran, Wall Street's longest winning run since October, Eurostar data breach</title>
       <description>Israel's prime minister Gadi Eisenkot meets Donald Trump at Mar-a-Lago with Iran top of the agenda, as two more ships are hit in the Strait of Hormuz. Wall Street notches a fourth straight gain while Congress sends a China chip export crackdown to the President. Plus Eurostar's third-party data breach, Quest Diagnostics' 2.45 million-person breach, an Apple macOS root flaw with public exploit code, and Aston Villa's win at Chelsea.
@@ -533,40 +574,6 @@ https://www.footballwebpages.co.uk/uefa-champions-league/20261209</description>
       <guid isPermaLink="false">morning-brief-2026-12-09</guid>
       <pubDate>Wed, 09 Dec 2026 07:00:00 +0000</pubDate>
       <itunes:duration>8:01</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-12-08 — Nvidia and Tesla drag Wall Street lower before the Fed, Eisenkot heads for a vote, Exchange zero-day exploited</title>
-      <description>US stocks fall as Nvidia's filing delay deepens its slide and Tesla's merger talks with SpaceX collapse, with a Fed rate hike widely expected on Wednesday; the FTSE edges to another record close. Gadi Eisenkot heads for a Knesset confidence vote that could end Benjamin Netanyahu's rule, Iran claims more tanker mine strikes in Hormuz, and Russia hits Ukrainian gas sites. In cyber, an unpatched Exchange Outlook on the web flaw is under attack. In sport, Barcelona host Manchester City tonight and Seattle rout Dallas on Monday Night Football.
-
-Sources:
-https://finwire.io/news/stock-markets-news/nasdaq-closes-15-lower-as-nvidia-and-tesla-lead-selloff-ahead-of-fed-rate-decision
-https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805
-https://www.cityam.com/nvidia-shares-slide-as-huang-scandal-delays-quarterly-financial-filing/
-https://finance.yahoo.com/markets/stocks/articles/nvidia-says-no-issues-older-003741723.html
-https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html
-https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/
-https://www.clickorlando.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/
-https://global.morningstar.com/en-gb/news/alliance-news/1796663195030239200/london-market-close-ftse-100-concedes-gains-amid-fresh-us-tech-woes
-https://www.profilenews.com/en/gold-and-oil-prices-today-december-7-2026/
-https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next
-https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/
-https://www.reviewjournal.com/news/politics-and-government/iran-says-3-oil-tankers-struck-mines-in-the-strait-of-hormuz-3923897/
-https://straits.live/briefs/2026-12-07
-https://www.hngn.com/articles/274065/20261206/kremlin-spurns-western-talks-push-strikes-hit-zaporizhzhia.htm
-https://www.csoonline.com/article/4257645/microsoft-warns-of-actively-exploited-exchange-server-owa-vulnerability.html
-https://www.cyberkendra.com/2026/12/cve-2026-145693-exchange-owa-zero-day.html
-https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/
-https://www.scworld.com/brief/veeam-vulnerabilities-under-active-exploitation
-https://www.freepressjournal.in/business/nestle-faces-80-million-ransom-threat-hackers-claim-theft-of-36-lakh-confidential-files
-https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/
-https://uk.sports.yahoo.com/news/barcelona-vs-man-city-lineups-163653391.html
-https://www.nbcwashington.com/news/sports/nfl/seahawks-cowboys-score-dak-prescott-darnold/4193012/
-https://www.americanfootballinternational.com/nfl-seahawks-demolish-cowboys-36-10-as-dallas-defense-collapses-on-monday-night-football</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-08.mp3" length="4293120" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>8:57</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
