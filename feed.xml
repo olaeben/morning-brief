@@ -11,7 +11,37 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Wed, 23 Dec 2026 06:06:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:05:50 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-24 — US and China extend trade truce as Dow tops 50,000, Russian barrage before Christmas ceasefire, Apple patches exploited iPhone flaw</title>
+      <description>Washington and Beijing extend their trade truce to July, and the Dow closes above 50,000 for the first time despite hot November PCE inflation. Russia pounds Ukraine hours before a US-brokered Christmas ceasefire, while the US disables another blockade runner in the Gulf of Oman. Plus an exploited iPhone zero-day, a Sompo Japan vendor breach, Boxing Day team news and Chisnall's win at Ally Pally.
+
+Sources:
+https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html
+https://www.cnbc.com/2026/12/23/pce-inflation-november.html
+https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200
+https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says
+https://www.news4jax.com/business/2026/12/24/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/
+https://view.asiae.co.kr/en/article/2026122405334778537
+https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine
+https://www.usnews.com/news/world/articles/2026-12-23/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire
+https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4684573/us-forces-disable-non-compliant-merchant-vessel-in-gulf-of-oman/
+https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know
+https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html
+https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+https://www.esecurityplanet.com/threats/news-sompo-japan-vendor-breach-apac-japan/
+https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/
+https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/
+https://www.wowt.com/2026/12/22/douglas-county-sheriffs-services-back-online-cyberattack-recovery-continues/
+https://sports.yahoo.com/soccer/articles/premier-league-boxing-day-2026-230635805.html
+https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-day-13-recap-van-gerwen-chisnall-through-searle-out/KGLt3Yl3/
+https://www.icc-cricket.com/tournaments/world-test-championship/news/new-zealand-add-key-all-rounder-to-squad-for-boxing-day-test</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-24.mp3" length="4670613" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>9:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-23 — Trump says no immediate Iran plan after Eisenkot talks, chip stocks slide on export bill, W3C hacked</title>
       <description>Donald Trump says there is no immediate plan for new action against Iran after his first meeting with Israel's prime minister Gadi Eisenkot. Chip stocks sink as Congress sends an AI chip export bill to the White House and S&amp;P cuts Nvidia's credit rating, ending Wall Street's four-day winning streak. Plus Imperial Brands rejects a fourth takeover bid, the W3C resets every password after a validator hack, an exploited ServiceNow flaw, Ipswich hunt for a manager and a big night for darts' old guard at Ally Pally.
@@ -539,41 +569,6 @@ https://sports.yahoo.com/nba/live/celtics-hawks-nba-cup-live-updates-score-semif
       <guid isPermaLink="false">morning-brief-2026-12-10</guid>
       <pubDate>Thu, 10 Dec 2026 07:00:00 +0000</pubDate>
       <itunes:duration>9:18</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-12-09 — Fed set to hike tonight, Eisenkot counts votes, Exchange zero-day still unpatched, Slavia stun Bayern</title>
-      <description>Wall Street rebounds on software and Microsoft as the Fed prepares to raise rates tonight, with the dot plot in focus; Asia slips and the FTSE steps back from its record. Gadi Eisenkot races to win a Knesset confidence vote, Iran claims more tanker mine strikes in Hormuz and Russian strikes continue in Ukraine. Microsoft's huge December Patch Tuesday leaves an exploited Exchange flaw unpatched. Slavia Prague win 5-3 at Bayern, Barcelona beat Manchester City, and Arsenal host Real Madrid tonight.
-
-Sources:
-https://ceoeconomy.com/article/nyse-market-close-2026-12-08
-https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/
-https://swingfolio.com/daily/us/2026-12-08/afternoon
-https://www.kaohooninternational.com/markets/596223
-https://kuwaittimes.com/article/55242/business/asian-stocks-fall-as-traders-gear-up-for-fed-decision/
-https://global.morningstar.com/en-gb/news/alliance-news/1796749812704428100/london-market-close-retailers-peg-back-ftse-100-as-us-rate-call-looms
-https://www.world-today-news.com/brent-settles-at-90-75-on-middle-east-supply-fears/
-https://thehill.com/business/6266282-fed-rate-hike-likely-inflation/
-https://www.latintimes.com/reuters-poll-fed-rate-hike-december-2026-602361
-https://www.morningstar.com/news/dow-jones/20261207514/week-ahead-for-fx-bonds-fed-to-lead-busy-week-of-central-bank-decisions
-https://www.timesofisrael.com/liveblog-december-08-2026/
-https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster
-https://www.thenationalnews.com/news/mena/2026/12/08/can-eisenkot-oust-netanyahu-three-hurdles-before-knesset-test/
-https://www.opb.org/article/2026/12/07/iran-says-3-oil-tankers-struck-mines-in-the-strait-of-hormuz-and-other-mideast-news/
-https://iranwire.com/en/news/161293-irgc-says-three-tankers-exploded-after-hitting-mines-in-strait-of-hormuz/
-https://thechrissampson.substack.com/p/ukraine-daily-december-8-2026-two
-https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/
-https://breachnews.com/research/microsoft-december-2026-patch-tuesday/
-https://thefactum.ai/articles/f63d0e14-146e-499e-940d-5e43c7215213
-https://breachnews.com/ransomware/nestle-emperador-ransomware-leak-site-claim/
-https://breachnews.com/ransomware/nycers-vendor-ransomware-attack/
-https://africasoccer.com/champions-league-barcelona-beat-manchester-city-as-bayern-lose-eight-goal-thriller/
-https://english.news.cn/20261209/968e656b4d8c42ddaaf2872b55f88e28/c.html
-https://www.footballwebpages.co.uk/uefa-champions-league/20261209</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-09.mp3" length="3845367" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>8:01</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
