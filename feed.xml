@@ -11,7 +11,37 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 24 Dec 2026 06:05:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:05:43 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-25 — Christmas truce largely holds in Ukraine, tankers hit off Oman, Dow ends Christmas Eve at a record</title>
+      <description>The first of three US-brokered holiday ceasefires takes effect in Ukraine, with both sides alleging violations but most of the front reported calm. Two tankers are struck off Oman a day after Trump and Eisenkot ruled out immediate Iran strikes, and Taiwan tells ships to ignore Chinese traffic orders. Wall Street and the FTSE close Christmas Eve higher, CISA flags exploited Movable Type and Quantum CatDV flaws, and we preview Boxing Day football and the MCG Test.
+
+Sources:
+https://www.chron.com/business/article/how-major-us-stock-indexes-fared-thursday-22596909.php
+https://uk.finance.yahoo.com/news/ftse-100-extends-santa-rally-132903760.html
+https://www.kiro7.com/news/business/shares-fall-japan/TXQDGHM2ZMZQ7GE2XGI6LO6BY4/
+https://edgeconsultancykw.com/oil-update-24-december-2026/
+https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire
+https://thehill.com/policy/international/6301394-zelensky-reports-christmas-ceasefire-violations/
+https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162
+https://english.aawsat.com/world/5356387-two-tankers-hit-oman-ukmto-says
+https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063
+https://www.israelhayom.com/2026/12/24/eisenkot-shifts-iran-approach-aligns-with-trump
+https://www.asiaone.com/asia/taiwan-condemns-china-maritime-drills-urges-ships-disregard-orders
+https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation
+https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/
+https://cryptobriefing.com/cisa-kev-movable-type-quantum-catdv/
+https://www.infosectoday.io/hackers-exploit-two-quantum-catdv-zero-days-to-create-admin-accounts-and-write-files/
+https://sports.yahoo.com/soccer/articles/premier-league-boxing-day-2026-230635805.html
+https://www.goal.com/en-gb/news/newcastle-united-manchester-city-watch-live-tv/blt3dbccb17f26211fe
+https://www.cricket.com.au/news/4627966/pat-cummins-australia-xi-boxing-day-test-mcg-konstas-weatherald-renshaw-starc-injuries-melbourne-new-zealand-tom-latham
+https://www.foxsports.com/stories/nba/2026-nba-christmas-games-schedule-matchups-start-times</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-25.mp3" length="4497396" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>9:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-24 — US and China extend trade truce as Dow tops 50,000, Russian barrage before Christmas ceasefire, Apple patches exploited iPhone flaw</title>
       <description>Washington and Beijing extend their trade truce to July, and the Dow closes above 50,000 for the first time despite hot November PCE inflation. Russia pounds Ukraine hours before a US-brokered Christmas ceasefire, while the US disables another blockade runner in the Gulf of Oman. Plus an exploited iPhone zero-day, a Sompo Japan vendor breach, Boxing Day team news and Chisnall's win at Ally Pally.
@@ -528,47 +558,6 @@ https://worldinsport.com/premier-league-weekend-preview-12-14-december-2026/</de
       <guid isPermaLink="false">morning-brief-2026-12-11</guid>
       <pubDate>Fri, 11 Dec 2026 07:00:00 +0000</pubDate>
       <itunes:duration>8:49</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-12-10 — Fed hikes and signals more, Israel votes on Eisenkot, NemesIIS under mass attack, Madrid sink Arsenal</title>
-      <description>The Fed raises rates a quarter point to 4 to 4.25 per cent and signals two more hikes in 2027; Wall Street ends flat, Broadcom beats, Asian chip stocks rally and the FTSE sits at a record close ahead of US inflation data. Israel's Knesset votes today on Gadi Eisenkot's government, Houthis hit Riyadh's Kingdom Tower and Washington tightens the squeeze on Iranian oil. The NemesIIS flaw in Microsoft IIS and ASP.NET is being mass-exploited. Real Madrid beat Arsenal 4-2, Porto win at Anfield and the Celtics reach the NBA Cup final.
-
-Sources:
-https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026
-https://www.swissinfo.ch/eng/stocks-fall-as-fed-hikes-and-signals-more-to-come:-markets-wrap/92509541
-https://www.bloomberg.com/news/articles/2026-12-09/the-fed-s-new-dot-plot-after-its-december-meeting-chart
-https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026
-https://www.news4jax.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/
-https://www.fxstreet.com/news/asian-stock-markets-capitalize-on-broadcoms-upgraded-guidance-ignore-hawkish-fed-policy-202612100404
-https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat
-https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars
-https://www.marketscreener.com/news/ftse-100-fades-from-record-level-but-peers-rise-ce7850dad88df525
-https://www.share-talk.com/ftse-100-hits-new-record-close-as-melrose-surges-22/
-https://primexbt.com/news/brent-settles-0-7-lower-at-90-10-as-u-s-crude-build-outweighs-hormuz-tanker-atta/
-https://www.morningstar.com/economy/falling-gas-prices-seen-driving-november-cpi-down-core-inflation-remains-elevated
-https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html
-https://www.haaretz.com/israel-news/israel-politics/2026-12-09/ty-article/.premium/eisenkot-unveils-coalition-deals-24-hours-before-vote-that-could-oust-netanyahu/000001a2-5ab9-d619-adb3-7fbb83630000
-https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site
-https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/
-https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions
-https://gcaptain.com/bessent-claims-victory-over-iranian-oil-exports-as-treasury-expands-sanctions/
-https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt
-https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
-https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/
-https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework
-https://www.bitdefender.com/en-us/blog/businessinsights/technical-advisory-nemesiis-rce-in-iis-and-aspnet-framework-cve-2026-142748
-https://pasqualepillitteri.it/en/news/41246/cisco-secure-email-gateway-flaw-cve-2026-131530-exploited
-https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/
-https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696
-https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700
-https://citizen.digital/article/beier-late-show-helps-dortmund-sink-inter-in-champions-league-n395388
-https://www.nba.com/news/emirates-nba-cup-live-updates-semifinals-december-8
-https://sports.yahoo.com/nba/live/celtics-hawks-nba-cup-live-updates-score-semifinals-stats-highlights-231713589.html</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-10.mp3" length="4463799" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>9:18</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
