@@ -11,7 +11,39 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Fri, 25 Dec 2026 06:05:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:05:32 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-26 — Missiles hit Kyiv as Christmas truce ends, Gulf tanker attacks continue, Newcastle host City on Boxing Day</title>
+      <description>Russian ballistic missiles struck Kyiv within about an hour of the 48-hour Christmas ceasefire expiring, after the Kremlin rejected Ukraine's call to extend it. Attacks on shipping around Oman and the Strait of Hormuz continue, and Pope Leo uses his Christmas message to highlight children in Ukraine, Gaza and Sudan. We recap the Christmas Eve market close, the Trellix HX and NemesIIS exploitation, Wembanyama's Christmas Day masterclass, a rain-hit start at the MCG and the Boxing Day Premier League card.
+
+Sources:
+https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor
+https://www.usnews.com/news/world/articles/2026-12-25/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire
+https://www.seattletimes.com/business/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce/
+https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire
+https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait?id=139085063&amp;entryId=139116722
+https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599
+https://www.thenationalnews.com/news/mena/2026/12/25/live-iran-war-tanker-strikes-iraq-damage-shipping/
+https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message
+https://www.upi.com/Top_News/World-News/2026/12/25/vatican-pope-christmas-message/4931798211614/
+https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/
+https://britbrief.co.uk/business/markets/ftse-100-extends-santa-rally-on-takeover-activity.html
+https://nationthailand.com/news/world/40075037
+https://uk.investing.com/news/stock-market-news/japan-shares-lower-at-close-of-trade-nikkei-225-down-059-5052223
+https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html
+https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/
+https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/
+https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/
+https://www.espn.com/nba/recap/_/gameId/401909097
+https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/
+https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-3rd-test-1528713/match-report
+https://www.beinsports.com/en-us/soccer/premier-league/articles/the-2026-premier-league-boxing-day-schedule-2026-12-25</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-26.mp3" length="4271036" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>8:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-25 — Christmas truce largely holds in Ukraine, tankers hit off Oman, Dow ends Christmas Eve at a record</title>
       <description>The first of three US-brokered holiday ceasefires takes effect in Ukraine, with both sides alleging violations but most of the front reported calm. Two tankers are struck off Oman a day after Trump and Eisenkot ruled out immediate Iran strikes, and Taiwan tells ships to ignore Chinese traffic orders. Wall Street and the FTSE close Christmas Eve higher, CISA flags exploited Movable Type and Quantum CatDV flaws, and we preview Boxing Day football and the MCG Test.
@@ -523,41 +555,6 @@ https://mb.com.ph/2026/12/09/wembanyama-powers-spurs-past-grizzlies-sets-up-nba-
       <guid isPermaLink="false">morning-brief-2026-12-12</guid>
       <pubDate>Sat, 12 Dec 2026 07:00:00 +0000</pubDate>
       <itunes:duration>8:28</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-12-11 — Eisenkot ousts Netanyahu, Wall Street sinks 3 per cent, F5 zero-day under attack</title>
-      <description>Gadi Eisenkot is sworn in as Israel's prime minister after a 58 to 50 Knesset vote ends the Netanyahu era. Wall Street suffers a broad selloff a day after the Fed's hike, dragging Asia lower, with UK GDP due this morning. Putin gives no timeline for ending the war in Ukraine, F5 and Microsoft flaws are under active attack, and Bournemouth's perfect Europa League run ends.
-
-Sources:
-https://www.cnbc.com/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu.html
-https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm
-https://portfolio-terminal.com/markets/stock-market-close/december-10-2026
-https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html
-https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-broadcom-jumps-on-strong-fiscal-q4-results-and-ai-revenue-guidance/
-https://finance.yahoo.com/news/nvidia-stocks-move-lower-0-181000400.html
-https://www.bls.gov/news.release/cpi.nr0.htm
-https://www.cbsnews.com/news/cpi-report-inflation-november-2026/
-https://live.euronext.com/en/financial-news/ftse-100-ends-lower-financial-commodity-linked-stocks-drag
-https://www.nationthailand.com/news/world/40074501
-https://www.cnbc.com/2026/12/10/oil-wti-brent-hormuz-dollar.html
-https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html
-https://www.kotakneo.com/news/global-markets/japan-stock-market-today-nikkei-225-index-plunges-nearly-2000-points-as-tech-stocks-track-wall-street-sell-off/
-https://aktiencheck.de/artikel/uk-gdp-october-2026-preview-ons-11-december-en
-https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference
-https://www.cbsnews.com/news/putin-touts-nuclear-arsenal-success-in-ukraine-year-end-press-conference/
-https://saudigazette.com.sa/article/666820/world/us-threatens-iran-with-devastating-response-if-it-attacks-us-forces-or-allies
-https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html
-https://www.csoonline.com/article/4225721/f5-fixes-actively-exploited-zero-day-flaw-in-big-ip-apm.html
-https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/amp/
-https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/
-https://www.uefa.com/uefaeuropaleague/news/02ac-2246bd430f71-2699961b9122-1000--europa-league-matchday-6-round-up-milan-outclass-sunderla/
-https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-vikings-hold-on-for-10-9-win-over-patriots
-https://worldinsport.com/premier-league-weekend-preview-12-14-december-2026/</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-11.mp3" length="4234146" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>8:49</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
