@@ -11,7 +11,41 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sun, 27 Dec 2026 06:06:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:06:01 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-28 — Trump lets chip export curbs become law, Russia pounds Kyiv after truce, Vodafone UK breach</title>
+      <description>President Trump says he won't sign the chip export bill but will let it become law, and Asian tech stocks slide in the last week of the year. Russia hits Kyiv's energy grid as the Christmas truce ends, Ukraine fires its own ballistic missiles into Russia for the first time, Iran claims tanker mine strikes in Hormuz, and Bangladesh blocks Sheikh Hasina's return. Plus the Vodafone UK breach that exposed some bank details, exploited ServiceNow and iPhone flaws, Arsenal's draw at Crystal Palace and New Zealand's lead at the MCG.
+
+Sources:
+https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html
+https://www.usnews.com/news/politics/articles/2026-12-27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him
+https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china
+https://finance.yahoo.com/markets/world-indices/articles/asian-shares-us-futures-slip-051340805.html
+https://swissinfo.ch/eng/asian-stocks,-nasdaq-futures-slip-on-chip-concerns:-markets-wrap/92602665
+https://portfolio-terminal.com/markets/stock-market-close/december-24-2026
+https://www.fxempire.com/forecasts/article/the-week-ahead-fed-minutes-test-stock-market-recovery-in-holiday-shortened-week-1655502
+https://krdo.com/news/national-world/cnn-world/2026/12/27/russian-missiles-and-drones-pummel-ukraine-as-christmas-truce-ends/
+https://www.upi.com/Top_News/World-News/2026/12/27/ukraine-russia-zelensky-ballistic-missile/6401798397319
+https://www.japantimes.co.jp/news/2026/12/27/world/zelenskyy-warns-russia-strikes/
+https://chinadaily.com.cn/a/202612/27/WS6b30f97ae4b03ebf851a4988.html
+https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence
+https://www.aninews.in/news/world/asia/bangladesh-govt-move-to-blockade-border-to-prevent-hasina-from-entering-country-and-facing-law-comes-into-question20261228102108/
+https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/
+https://www.ispreview.co.uk/index.php/2026/12/vodafone-uk-confirms-data-breach-of-some-customer-details.html
+https://www.bleepingcomputer.com/news/security/
+https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/
+https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/
+https://www.tntsports.co.uk/football/premier-league/2026-2027/crystal-palace-arsenal_mtc21882996/live-commentary.shtml
+https://www.nbcsports.com/soccer/live/crystal-palace-vs-arsenal-live-updates-score-goals-highlights-stats-2026-december-27?cid=nbcnews
+https://onefootball.com/en/news/premier-league-table-after-arsenals-draw-with-crystal-palace-44033081
+https://www.cbssports.com/soccer/premier-league/schedule/
+https://www.abc.net.au/news/2026-12-28/australia-vs-new-zealand-boxing-day-test-live-updates-day-three/107534726</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-28.mp3" length="4130093" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>8:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-27 — Russia strikes Kyiv as truce ends, Coinbase hit on Christmas Day, City close on Arsenal</title>
       <description>Russian missiles hit Kyiv within an hour of the Christmas ceasefire ending, and Zelensky warns of a massive strike before New Year. Tanker attacks continue in the Gulf and Sheikh Hasina plans to return to Bangladesh on Monday. We recap the Christmas Eve market close and the week ahead, Coinbase's Christmas Day exploit, an unpatched PaperCut zero-day and the Nexi breach, plus City's win at Newcastle, Liverpool's draw at Hull and a rain-hit start at the MCG.
@@ -516,42 +550,6 @@ https://www.espn.com/nfl/recap/_/gameId/401873115</description>
       <guid isPermaLink="false">morning-brief-2026-12-14</guid>
       <pubDate>Mon, 14 Dec 2026 07:00:00 +0000</pubDate>
       <itunes:duration>9:11</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-12-13 — Ceasefire hopes shadowed by Kyiv car bomb, Eisenkot weighs Iran, Joshua beats Fury</title>
-      <description>A weekend edition. Ukraine's promised holiday ceasefires and record prisoner swap are overshadowed by a car bomb in Kyiv that killed a senior general, while Israel's new prime minister Gadi Eisenkot is reportedly pressed by Benjamin Netanyahu to strike Iran. Wall Street ends a bruising week with a tech-led bounce as oil slides to its lowest since August, ahead of UK jobs, inflation and a Bank of England decision. HashiCorp's Terraform cloud stays offline after a breach, Microsoft's Exchange zero-day remains unpatched, Manchester City and Chelsea share six goals, and Anthony Joshua beats Tyson Fury in Cardiff.
-
-Sources:
-https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/
-https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong
-https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/
-https://cbonds.com/news/4227189/
-https://global-view.com/week-in-review-ai-funding-jitters-fed-hike-oil/
-https://journalarta.com/en/2026/12/11/ftse-100-closes-0-89-lower-as-bank-losses-oil-slide-and-flat-uk-gdp-weigh/
-https://www.hl.co.uk/shares/stock-market-news/market-reports/london-close-stocks-erase-early-gains,-end-week-lower
-https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/
-https://www.upi.com/Top_News/US/2026/12/12/trump-putin-holiday-ceasefire/3581797094655/
-https://www.pbs.org/newshour/world/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20
-https://www.cbc.ca/news/world/car-bombing-ukraine-9.7457252
-https://www.timesofisrael.com/report-eisenkot-met-top-security-chiefs-for-briefing-apparently-focused-on-iran/
-https://www.iranintl.com/en/202612113459
-https://www.middleeasteye.net/live-blog/live-blog-update/handover-meeting-netanyahu-urges-eisenkot-attack-iran-immediately
-https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war
-https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/
-https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W
-https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html
-https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/
-https://www.nbcsports.com/soccer/live/manchester-city-vs-chelsea-live-updates-score-goals-highlights-stats-2026-december-12
-https://www.mancity.com/news/mens/manchester-city-v-chelsea-match-report-12-december-2026-63932691
-https://www.skysports.com/football-scores-fixtures/2026-12-13
-https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-12-14-december-2026/
-https://www.nacionale.com/en/articles/fury-vs-joshua-scorecards-judges-why-decision-controversial
-https://www.nba.com/news/emirates-nba-cup-championship-spurs-celtics-live-updates</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-13.mp3" length="4288868" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>8:56</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
