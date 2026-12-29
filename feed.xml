@@ -11,7 +11,39 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Mon, 28 Dec 2026 06:06:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:05:41 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-29 — US strikes Cuba as Havana cuts ties, Wall Street dips while Asia rallies, HaloPSA zero-day</title>
+      <description>The United States bombs drone and missile sites in Havana, the first US strikes on Cuba since 1961, and Cuba says it is severing diplomatic ties. Wall Street slips, Asia shrugs it off, and Brent sits near 91 dollars as tankers are hit near Hormuz and Iran rejects direct talks. Plus the HaloPSA zero-day, Springer Nature's outage, New Zealand's lead at the MCG and tonight's Premier League games.
+
+Sources:
+https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html
+https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba
+https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike
+https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response
+http://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/
+https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html
+https://www.clickondetroit.com/business/2026/12/29/asian-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/
+https://hdfcsky.com/news/brent-crude-oil-price-today-december-29-2026-brent-rises-1percent-to-91-1-on-hormuz-attacks
+https://www.bbntimes.com/global-economy/ftse-100-closed-for-boxing-day-bank-holiday-at-10-946-32-what-the-cuba-strike-and-chip-curbs-mean-for-tuesday-s-reopening
+https://www.fxempire.com/forecasts/article/the-week-ahead-fed-minutes-test-stock-market-recovery-in-holiday-shortened-week-1655502
+https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-28-2026
+https://www.timesofisrael.com/liveblog-december-29-2026
+https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-26-2026
+https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/
+https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/
+https://therecord.media/cyberattack-disrupts-access-to-science-journals
+https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/
+https://www.thetelegraph.com/sports/article/new-zealand-takes-a-146-run-lead-over-australia-22600511.php
+https://www.sportsmole.co.uk/football/premier-league/spurs-vs-brighton-and-hove-albion_game_264852.html
+https://www.squawka.com/us/news/premier-league/match-preview-everton-vs-manchester-city-29-12-26-premier-league/
+https://sports.yahoo.com/nfl/articles/chiefs-clinch-playoff-berth-saturday-142800832.html</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-29.mp3" length="4381036" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>9:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-28 — Trump lets chip export curbs become law, Russia pounds Kyiv after truce, Vodafone UK breach</title>
       <description>President Trump says he won't sign the chip export bill but will let it become law, and Asian tech stocks slide in the last week of the year. Russia hits Kyiv's energy grid as the Christmas truce ends, Ukraine fires its own ballistic missiles into Russia for the first time, Iran claims tanker mine strikes in Hormuz, and Bangladesh blocks Sheikh Hasina's return. Plus the Vodafone UK breach that exposed some bank details, exploited ServiceNow and iPhone flaws, Arsenal's draw at Crystal Palace and New Zealand's lead at the MCG.
@@ -515,41 +547,6 @@ https://www.ecb.co.uk/news/4618999/all-you-need-to-know-about-england-mens-test-
       <guid isPermaLink="false">morning-brief-2026-12-15</guid>
       <pubDate>Tue, 15 Dec 2026 07:00:00 +0000</pubDate>
       <itunes:duration>9:35</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-12-14 — Asia bounces as central bank week begins, Iran's mine claims denied, Villa hit Coventry for six</title>
-      <description>Asian shares rally after Friday's tech rebound on Wall Street, with Oracle results tonight and the Bank of England, ECB and Bank of Japan all expected to hike this week. Iran claims five tankers hit mines in the Strait of Hormuz, which US Central Command calls false, as Israel's new prime minister Gadi Eisenkot holds his first security meeting and G20 leaders gather in Miami. Microsoft IIS and ASP.NET flaws remain under active attack, Woolworths in Australia stays offline after a cyber attack, and Arsenal stay top while Aston Villa win six-nil at Coventry.
-
-Sources:
-https://www.clickondetroit.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/
-https://www.brecorder.com/news/40453503/asia-stocks-bounce-eyes-on-central-banks-and-nvidia
-https://ceoeconomy.com/article/nyse-market-close-2026-12-11
-https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/
-https://brecorder.com/news/40453461/ftse-100-snaps-two-week-rally-as-energy-bank-stocks-fall
-https://financefeeds.com/oil-price-today-brent-84-77-sunday-futures-reopen-lowest-settle-since-august-bull-90-bear-79/
-https://www.business-standard.com/markets/commodities/oil-prices-rebound-from-four-month-lows-on-fear-of-more-houthi-attack-126121400081_1.html
-https://abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624
-https://www.fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899
-https://english.news.cn/northamerica/20261214/3388b908fe084c1d8e9b1a59acf72790/c.html
-https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480
-https://www.news4jax.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/
-https://www.timesofisrael.com/liveblog-december-13-2026/
-https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold
-https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20
-https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/
-https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html
-https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/
-https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496
-https://breachnews.com/ransomware/tceq-shard-ransomware-data-leak-claim/
-https://www.skysports.com/football-scores-fixtures/2026-12-13
-https://www.livesoccertv.com/schedules/2026-12-13/
-https://www.espn.com/nfl/recap/_/gameId/401873119
-https://www.espn.com/nfl/recap/_/gameId/401873115</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-14.mp3" length="4410033" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>9:11</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
