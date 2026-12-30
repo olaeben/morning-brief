@@ -11,7 +11,37 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Tue, 29 Dec 2026 06:05:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:05:19 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-30 — UN spars over US strikes on Cuba, Zelensky warns of pre-truce barrage, Google says Gemini code stolen</title>
+      <description>The UN Security Council met in emergency session over the US strikes on Havana but took no action, while Zelensky warned Russia has around 70 missiles ready before tonight's New Year ceasefire. Wall Street slipped again on Big Tech weakness, and Google and Citrix both disclosed Christmas-period breaches. In the Premier League, Everton held Manchester City and Leeds thrashed Hull to go fourth.
+
+Sources:
+https://www.toledoblade.com/business/stock-market/2026/12/29/stocks-close-lower-wall-street-another-pullback-big-tech-shares-weighs-market/stories/20261229101
+https://japantoday.com/category/business/asian-shares-advance-despite-losses-in-u.s.-technology-stocks-after-strikes-on-cuba
+https://abcnews.com/Business/wireStory/asian-shares-mixed-after-pullback-major-tech-stocks-139254049
+https://www.share-talk.com/ftse-100-extends-santa-rally-to-seven-sessions/
+https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/
+https://www.investorideas.com/news/2026/mining/12293-daily-gold-trading-report-tuesday-december-29-2026.asp
+https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack
+https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law
+https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba
+https://aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike
+https://www.thejournal.ie/zelenskyy-says-russia-is-planning-massive-strike-ahead-of-new-year-ceasefire-7270996-Dec2026/
+https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html
+https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
+https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/
+https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/
+https://www.nationpress.com/sports/city-stall-at-everton-door-opens-for-arsenal
+https://www.clickondetroit.com/sports/2026/12/29/high-flying-leeds-up-to-fourth-in-the-premier-league-with-5-0-rout-of-hull/
+https://www.thescore.com/epl/news/3695577/brighton-held-to-draw-with-spurs-leeds-thrash-hull-to-go-4-th
+https://www.espn.co.uk/football/team/fixtures/_/id/359/arsenal</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-30.mp3" length="3999351" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>8:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-29 — US strikes Cuba as Havana cuts ties, Wall Street dips while Asia rallies, HaloPSA zero-day</title>
       <description>The United States bombs drone and missile sites in Havana, the first US strikes on Cuba since 1961, and Cuba says it is severing diplomatic ties. Wall Street slips, Asia shrugs it off, and Brent sits near 91 dollars as tankers are hit near Hormuz and Iran rejects direct talks. Plus the HaloPSA zero-day, Springer Nature's outage, New Zealand's lead at the MCG and tonight's Premier League games.
@@ -511,42 +541,6 @@ https://www.pdc.tv/news/2026/december/15/2026-27-paddy-power-world-darts-champio
       <guid isPermaLink="false">morning-brief-2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
       <itunes:duration>8:21</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-12-15 — AI sell-off sinks Kospi, Burnham confronts Putin at G20, Etherscan breached via IIS flaws</title>
-      <description>Asian chip stocks tumble after Wall Street falls more than one per cent and Oracle's strong quarter is overshadowed by a shrinking backlog, with UK jobs data out this morning. At the G20 in Miami, Andy Burnham tells Vladimir Putin he alone can end the war, as Iran and the US trade claims over mines and the blockade, and an earthquake in north-west China kills at least 61. Etherscan says attackers exploited the NemesIIS and IIS2Bleed flaws, AJ Bell confirms some customer data was accessed, CISA flags an exploited Vite bug, and Hull beat Tottenham to go sixth.
-
-Sources:
-https://www.investing.com/news/economy-news/trading-day-ai-gloom-thickens-5085998
-https://ceoeconomy.com/article/nyse-market-close-2026-12-14
-https://www.france24.com/en/live-news/20261215-asian-stocks-track-wall-st-losses-on-persistent-ai-worries
-https://www.fxstreet.com/news/asian-stocks-slide-on-ai-concerns-and-fed-rate-hike-bets-kospi-leads-losses-202612150421
-https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html
-https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat
-https://wisevoter.com/world/uk/2026/12/14/ftse-100-closes-lower-metal-prices
-https://tradingeconomics.com/commodity/brent-crude-oil
-https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment
-https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20
-https://gvwire.com/2026/12/14/divisions-over-war-in-ukraine-show-as-putin-addresses-g20-summit/
-https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda
-https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639
-https://www.theamericanconservative.com/iran-war-day-283-centcom-says-it-struck-blockade-violating-tanker/
-https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china
-https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39
-https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html
-https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack
-https://cyberpress.org/cisa-vite-vulnerability/
-https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/
-https://therecord.media/akira-ransomware-takedown
-https://www.tottenhamhotspur.com/match/2645340/hull-city-tottenham-hotspur?tab=overview
-https://www.skysports.com/football-scores-fixtures/2026-12-14
-https://www.skysports.com/darts/news/13623753/world-darts-championship-michael-smith-sets-alexandra-palace-alight-as-rob-cross-ross-smith-also-progress
-https://www.ecb.co.uk/news/4618999/all-you-need-to-know-about-england-mens-test-tour-of-south-africa</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-15.mp3" length="4597227" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-15</guid>
-      <pubDate>Tue, 15 Dec 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>9:35</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
