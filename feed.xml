@@ -11,7 +11,42 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Wed, 30 Dec 2026 06:05:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:05:51 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-31 — Fed minutes point to more hikes as stocks slide, New Year truce begins in Ukraine, Arsenal end 2026 six clear</title>
+      <description>Minutes from the Fed's December meeting show almost all officials expect further rate rises, and Wall Street fell for a third day while gold hit a five-week low. A 48-hour US-brokered New Year ceasefire began in Ukraine after a prisoner swap and a night of deadly strikes, while tanker attacks spread from Hormuz to Saudi Arabia's Red Sea coast. CISA added eight more actively exploited flaws to its catalogue, and Arsenal beat Fulham to finish the year six points clear.
+
+Sources:
+https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383
+https://www.usnews.com/news/business/articles/2026-12-30/how-major-us-stock-indexes-fared-wednesday-12-30-2026
+https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm
+https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html
+https://www.clickondetroit.com/business/2026/12/31/tokyo-and-some-other-asian-markets-are-closed-for-a-holiday-while-those-that-are-open-trade-mixed/
+https://www.thestandard.com.hk/finance/article/352752/Hang-Seng-opens-150-points-lower-on-New-Years-Eve-as-tech-stocks-slip
+https://www.share-talk.com/ftse-100-closes-at-10948-as-reckitt-gains-rs-group-slumps-7-7/
+https://thecircuitry.to/article/brent-settles-at-8703-and-wti-at-7636-as-a-us-stock-build-hits-oil-myanhmu1
+http://www.kitco.com/opinion/2026-12-30/gold-price-falls-again-fed-signals-more-rate-hikes
+https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/
+https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect
+https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/
+https://www.irishtimes.com/world/europe/2026/12/30/russian-attacks-trap-223-miners-in-ukraine-before-ceasefire-takes-effect/
+https://www.thenationalnews.com/news/mena/2026/12/30/tanker-at-aramco-refinery-struck-by-projectile-ukmto-says/
+https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076
+https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/
+https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/
+https://intel.threadlinqs.com/threat/TL-2026-9200
+https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html
+https://www.flashscore.co.uk/news/arsenal-go-six-points-clear-after-coming-from-behind-to-beat-fulham/4zduFSMc/
+https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win
+https://www.espn.co.uk/football/match/_/gameId/401879189
+https://www.skysports.com/football/manchester-united-vs-sunderland/559621
+https://www.nba.com/news/starting-5-december-30-2026</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-31.mp3" length="4270079" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 07:00:00 +0000</pubDate>
+      <itunes:duration>8:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-30 — UN spars over US strikes on Cuba, Zelensky warns of pre-truce barrage, Google says Gemini code stolen</title>
       <description>The UN Security Council met in emergency session over the US strikes on Havana but took no action, while Zelensky warned Russia has around 70 missiles ready before tonight's New Year ceasefire. Wall Street slipped again on Big Tech weakness, and Google and Citrix both disclosed Christmas-period breaches. In the Premier League, Everton held Manchester City and Leeds thrashed Hull to go fourth.
@@ -497,50 +532,6 @@ https://www.nba.com/watch/video/game-recap-spurs-106-raptors-93-dec-16?plsrc=nba
       <guid isPermaLink="false">morning-brief-2026-12-17</guid>
       <pubDate>Thu, 17 Dec 2026 07:00:00 +0000</pubDate>
       <itunes:duration>9:18</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-12-16 — Dow wipes out its 2026 gains, record Russia-Ukraine prisoner swap, MetLife discloses breach</title>
-      <description>The Dow falls almost 800 points and erases its gains for the year as hot core producer prices revive Fed rate-hike fears, Asia follows lower, and UK inflation figures land this morning ahead of Thursday's Bank of England decision. Russia and Ukraine begin the biggest prisoner swap of the war, the G20 in Miami ends with the Doral Declaration, and Iran says it is moving to break the US naval blockade. MetLife discloses a breach of its US group benefits portals, CISA flags an exploited VMware vCenter flaw, and Manchester City thrash ten-man Bradford to reach the Carabao Cup semi-finals.
-
-Sources:
-https://signalpostnews.com/stock-market-today-december-15-2026-dow-erases-2026-gains
-https://usnewsamerica.com/dow-falls-786-points-to-47713-51-on-december-15-as-the-sp-500-drops-1-30-percent-and-the-dow-turns-negative-for-2026/
-https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/
-https://www.marketscreener.com/news/dow-nasdaq-erase-2026-gains-as-nvidia-hits-fresh-low-for-the-year-ce7850dfdd8df526
-https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/
-https://www.beaumontenterprise.com/news/world/article/asian-stocks-are-mixed-after-losses-in-major-22583447.php
-https://www.icmarkets.com.au/blog/us-stock-futures-fall-as-market-losses-deepen-16th-december-2026-ic-markets/
-https://www.stl.news/stock-market-today-update-december-16-2026-1230-am-et/
-https://proactiveinvestors.com/companies/news/1103547/markets-live-london-stocks-drop-at-midday-as-weak-uk-jobs-data-weighs-on-banks-1103547.html
-https://www.lbc.co.uk/article/71216646077f4ff68190eb4100abcdf0-5HjdpXD_2/
-https://www.aol.co.uk/articles/uks-jobless-rate-increases-4-075034000.html
-https://fxstreet.com/news/pound-sets-a-new-low-on-doubtful-pay-data-ahead-of-the-boe-202612152225
-https://investinglive.com/news/uk-inflation-to-offer-one-last-test-for-the-boe-before-tomorrow
-https://www.financecalendar.com/event/uk-cpi-inflation-december-2026/
-https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war
-https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195
-https://www.nbcnews.com/world/russia/ukraine-russia-execute-largest-prisoner-swap-war-us-brokered-deal-rcna614676
-https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026/
-https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/
-https://www.foxnews.com/live-news/g20-summit-miami-trump-putin-ukraine-december-14
-https://www.arabnews.com/middle-east/iran-taking-concrete-steps-to-break-us-blockade-top-security-official-rezaei-says-3016611
-https://gulfnews.com/world/mena/trump-says-irans-seaborne-crude-oil-exports-down-to-zero-1.500785381
-https://www.newsnationnow.com/world/us-iran-war-kuwait-air-base-strike-strait-of-hormuz/
-https://www.investing.com/news/stock-market-news/metlife-reveals-data-breach-as-cyber-hacks-surge-5087139
-https://www.insurancebusinessmag.com/us/news/benefits/metlife-data-breach-exposes-us-group-benefits-portals-601161.aspx
-https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog
-https://securityonline.info/cisa-kev-catalog-vmware-vcenter-onlyoffice/
-https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/
-https://www.ans.org/news/article-8664/nuclear-energy-agencies-among-targets-in-cybersecurity-incidents/
-https://citisportsonline.com/2026/12/man-city-hand-10-man-bradford-a-5-0-beating-to-reach-carabao-cup-semis/
-https://www.efl.com/news/2026/december/15/how-to-watch-every-carabao-cup-quarter-final-game-on-sky-sports-this-week/
-https://www.lohsports.com/post/2026-27-premier-league-roundup-gameweek-15
-https://www.pdc.tv/news/2026/december/15/2026-27-paddy-power-world-darts-championship---day-five-latest/</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-16.mp3" length="4008749" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>8:21</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
