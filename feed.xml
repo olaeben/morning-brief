@@ -11,7 +11,40 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 31 Dec 2026 06:05:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:06:38 +0000</lastBuildDate>
+    <item>
+      <title>2027-01-01 — Stocks end 2026 lower as Iran strike talk lifts oil, New Year truce tested in Ukraine, Arsenal six clear</title>
+      <description>Wall Street ended 2026 with a fourth straight loss as reports that the US is weighing renewed strikes on Iran sent oil up almost six per cent, though all three major US indexes still posted modest annual gains and the FTSE 100 rose about ten per cent. Ukraine's 48-hour New Year ceasefire runs until tonight amid accusations of violations. Zoho confirmed a customer data breach, and Arsenal came from behind to beat Fulham and finish the year six points clear.
+
+Sources:
+https://www.nasdaq.com/articles/us-stocks-finish-2026-four-day-losing-streak-post-strong-yearly-gains
+https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html
+https://www.tribuneindia.com/news/artificial-intelligence-trade-concerns/us-stocks-fall-on-final-trading-day-of-2026-as-oil-prices-surge-amid-iran-tensions
+https://que.com/2026-ends-with-stocks-up-just-6-and-the-10-year-treasury-above-5-a-costlier-starting-line-for-2027/
+https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices/
+https://www.oilandgasmiddleeast.com/news/brent-rises-iran-strike-report
+https://www.rte.ie/news/business/2026/1231/1604422-ftse-100-jumps-10-in-2026-after-hitting-all-time-highs/
+https://www.share-talk.com/ftse-100-closes-2026-at-10954-as-london-matches-historic-six-year-winning-streak/
+https://admiralmarkets.com/analytics/traders-blog/gold-worst-year-since-2013
+https://www.babypips.com/analysis/gold-2026-year-end-review
+https://unn.ua/en/news/a-48-hour-new-years-ceasefire-has-begun-between-ukraine-and-russia
+https://aa.com.tr/en/russia-ukraine-war/new-years-ceasefire-between-russia-ukraine-goes-into-effect/4176306
+https://www.wlrn.org/light/americas/2026-12-28/live-updates-cuba-us-strikes-drones-trump-havana
+https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/
+https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/
+https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
+https://cryptobriefing.com/cisa-kev-sonicwall-movable-type-rocket/
+https://www.101greatgoals.com/match-reports/fulham-1-2-arsenal-gunners-fight-back-to-go-six-clear/
+https://www.irishnews.com/sport/soccer/arsenal-extend-lead-at-the-top-with-comeback-win-at-free-falling-fulham-XF7TQZDADVPRBH5TUZHFXGSQUY/
+https://www.liverpoolfc.com/news/aston-villa-2-5-liverpool-premier-league-match-report
+https://footballboard.co.uk/premier-league/premier-league-confirms-seven-boxing-day-fixtures-for-2026
+https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-littler-besiegt-dekker-nach-kurioser-szene</description>
+      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2027-01-01.mp3" length="4057146" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 07:00:00 +0000</pubDate>
+      <itunes:duration>8:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-31 — Fed minutes point to more hikes as stocks slide, New Year truce begins in Ukraine, Arsenal end 2026 six clear</title>
       <description>Minutes from the Fed's December meeting show almost all officials expect further rate rises, and Wall Street fell for a third day while gold hit a five-week low. A 48-hour US-brokered New Year ceasefire began in Ukraine after a prisoner swap and a night of deadly strikes, while tanker attacks spread from Hormuz to Saudi Arabia's Red Sea coast. CISA added eight more actively exploited flaws to its catalogue, and Arsenal beat Fulham to finish the year six points clear.
@@ -486,52 +519,6 @@ https://www.espn.com/nba/boxscore/_/gameId/401910131</description>
       <guid isPermaLink="false">morning-brief-2026-12-18</guid>
       <pubDate>Fri, 18 Dec 2026 07:00:00 +0000</pubDate>
       <itunes:duration>10:06</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-12-17 — Bank of England decision day, Iran sets Hormuz tankers ablaze, Nvidia sparks a Wall Street rebound</title>
-      <description>The Bank of England decides on rates at noon after UK inflation held at 3.6 per cent, with markets leaning towards a hike to 4.25 per cent. Iran's Revolutionary Guards say four tankers are burning in the Strait of Hormuz and declare a new phase of control, pushing Brent above 88 dollars, while Wall Street rebounds on Nvidia and Asia follows. Kyiv is hit during the record prisoner swap, Brazil, Canada and Mexico launch a trilateral pact, CISA adds 22 exploited flaws to its catalogue, and Liverpool and Crystal Palace reach the Carabao Cup semi-finals.
-
-Sources:
-https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026
-https://generationmoney.co.uk/news/uk-inflation-november-2026/
-https://stockanalysis.com/news/uk-inflation-november-2026/
-https://www.globalbankingandfinance.com/boe-hold-rates-4-00-december-17-narrow-majority-economists/
-https://www.khaleejtimes.com/business/goldman-sachs-expects-boe-to-hike-rates-this-week-hold-likely-in-2027-2
-https://live.euronext.com/en/financial-news/ftse-100-falls-1-ahead-boe-rate-decision
-https://www.share-talk.com/ftse-100-drops-108-points-ahead-of-interest-rate-decision/
-https://www.marketscreener.com/news/ftse-100-falls-as-uk-business-growth-slows-ce7850dfd08dff27
-https://www.bnnbloomberg.ca/markets/2026/12/16/world-stocks-fall-after-losses-in-major-technology-stocks-deepen-on-wall-street/
-https://www.washingtontimes.com/news/2026/dec/16/wall-street-higher-nvidia-leads-way-day-dow-lost-gain-2026/
-https://portfolio-terminal.com/markets/stock-market-close/december-16-2026
-https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/
-https://investinglive.com/news/investinglive-americas-fx-news-wrap-16-dec-nasdaq-rebounds-as-the-dollar-yields-and-oil-climb/
-https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-led-tech-050624415.html
-https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf/
-https://www.usnews.com/news/world/articles/2026-12-16/iran-says-oil-tankers-on-fire-in-hormuz-announces-new-phase-of-management
-https://www.iranintl.com/en/202612162767
-https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks
-https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421
-https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/
-https://www.worthynews.com/119817-russian-attacks-ukraine-prisoner-exchange
-https://kyivindependent.com/5-injured-in-attack-on-russias-perm-gunpowder-factory-reportedly-on-fire/
-https://www.yahoo.com/news/world/articles/brazil-canada-mexico-agree-deepen-232538184.html
-https://www.geo.tv/latest/695227-brazil-canada-and-mexico-launch-trilateral-alliance-on-trade-and-organised-crime-at-trump-hosted-g20
-https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog
-https://mlq.ai/news/cisa-adds-22-exploited-flaws-in-one-day-giving-agencies-until-dec-19/
-https://windowsforum.com/news/cisa-adds-iis2bleed-and-21-other-exploited-flaws-to-kev-patch-windows-servers.457275/
-https://securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability
-https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html
-https://bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks
-https://www.thejournal.ie/carabao-cup-quarter-final-results-2-7261678-Dec2026/
-https://www.safc.com/news/2026/december/16/sunderland-exit-carabao-cup-at-quarter-final-stage/
-https://www.espn.com/cricket/scores
-https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title
-https://www.nba.com/watch/video/game-recap-spurs-106-raptors-93-dec-16?plsrc=nba&amp;collection=2026-27-game-recaps</description>
-      <enclosure url="https://olaeben.github.io/morning-brief/episodes/2026-12-17.mp3" length="4467636" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 07:00:00 +0000</pubDate>
-      <itunes:duration>9:18</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
